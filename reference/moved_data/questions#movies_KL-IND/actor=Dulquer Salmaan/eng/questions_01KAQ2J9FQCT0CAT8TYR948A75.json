@@ -1,0 +1,662 @@
+[
+  {
+    "questionid": "01KAQ2J9FP2HAM3002K58SC3Y3",
+    "question": "What is Dulquer Salmaan's profession?",
+    "options": [
+      "Actor",
+      "Doctor",
+      "Engineer",
+      "Teacher"
+    ],
+    "answer": "Actor",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Dulquer Salmaan is known for his work as an actor in Indian cinema.",
+    "hint": "He stars in movies.",
+    "tags": [
+      "career",
+      "profession"
+    ],
+    "related_info": "He is also a producer and singer."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A68",
+    "question": "Which Indian film industry is Dulquer Salmaan most associated with?",
+    "options": [
+      "Malayalam",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "answer": "Malayalam",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He predominantly works in Malayalam films.",
+    "hint": "His father is a Malayalam superstar.",
+    "tags": [
+      "industry",
+      "regional cinema"
+    ],
+    "related_info": "He has also acted in Tamil, Telugu, and Hindi films."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A69",
+    "question": "Who is Dulquer Salmaan's famous father?",
+    "options": [
+      "Mammootty",
+      "Rajinikanth",
+      "Amitabh Bachchan",
+      "Mohanlal"
+    ],
+    "answer": "Mammootty",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Dulquer Salmaan is the son of renowned actor Mammootty.",
+    "hint": "His father is a legendary Malayalam actor.",
+    "tags": [
+      "family",
+      "background"
+    ],
+    "related_info": "Mammootty is a multiple National Award winner."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6A",
+    "question": "In which year did Dulquer Salmaan make his acting debut?",
+    "options": [
+      "2012",
+      "2010",
+      "2014",
+      "2016"
+    ],
+    "answer": "2012",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He debuted in the film Second Show in 2012.",
+    "hint": "His debut was in the early 2010s.",
+    "tags": [
+      "debut",
+      "filmography"
+    ],
+    "related_info": "He won the Filmfare Award for Best Male Debut – South."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6B",
+    "question": "Which movie marked Dulquer Salmaan's breakthrough in Malayalam cinema?",
+    "options": [
+      "Ustad Hotel",
+      "Charlie",
+      "Bangalore Days",
+      "Kurup"
+    ],
+    "answer": "Ustad Hotel",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Ustad Hotel was his breakout film and earned him critical acclaim.",
+    "hint": "The film is set in Kozhikode's food culture.",
+    "tags": [
+      "breakthrough",
+      "movies"
+    ],
+    "related_info": "He played the role of Faizi."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6C",
+    "question": "Which character did Dulquer Salmaan play in the movie Charlie?",
+    "options": [
+      "Charlie",
+      "Faizi",
+      "Krishnan",
+      "Aadi"
+    ],
+    "answer": "Charlie",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played the titular role of Charlie.",
+    "hint": "The movie shares its name with his character.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "Charlie won him a Kerala State Film Award."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6D",
+    "question": "Which film features Dulquer Salmaan as a video game developer?",
+    "options": [
+      "O Kadhal Kanmani",
+      "Sita Ramam",
+      "Kammattipaadam",
+      "Kurup"
+    ],
+    "answer": "O Kadhal Kanmani",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Aadi, a video game developer, in O Kadhal Kanmani.",
+    "hint": "This is a Mani Ratnam film.",
+    "tags": [
+      "roles",
+      "Tamil cinema"
+    ],
+    "related_info": "The film was praised for its modern romance."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6E",
+    "question": "Which movie did Dulquer Salmaan star in alongside Parvathy Thiruvothu?",
+    "options": [
+      "Charlie",
+      "Sita Ramam",
+      "Kurup",
+      "Karwaan"
+    ],
+    "answer": "Charlie",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Parvathy Thiruvothu was his co-star in Charlie.",
+    "hint": "The film is known for magical realism.",
+    "tags": [
+      "co-stars",
+      "movies"
+    ],
+    "related_info": "The movie is directed by Martin Prakkat."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6F",
+    "question": "What is Dulquer Salmaan's birth date?",
+    "options": [
+      "July 28, 1986",
+      "August 15, 1985",
+      "June 10, 1983",
+      "January 1, 1987"
+    ],
+    "answer": "July 28, 1986",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He was born on July 28, 1986.",
+    "hint": "His birthday is in July.",
+    "tags": [
+      "personal",
+      "biography"
+    ],
+    "related_info": "He was born in Kochi, Kerala."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6G",
+    "question": "Which film did Dulquer Salmaan play the role of Ram?",
+    "options": [
+      "Sita Ramam",
+      "Kurup",
+      "Karwaan",
+      "Solo"
+    ],
+    "answer": "Sita Ramam",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Ram in Sita Ramam.",
+    "hint": "The film title contains his character's name.",
+    "tags": [
+      "roles",
+      "Telugu cinema"
+    ],
+    "related_info": "Sita Ramam is a romantic drama."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6H",
+    "question": "Which award has Dulquer Salmaan won for his acting?",
+    "options": [
+      "Kerala State Film Award",
+      "National Film Award",
+      "Oscar",
+      "Padma Shri"
+    ],
+    "answer": "Kerala State Film Award",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the Kerala State Film Award for Charlie.",
+    "hint": "It is a state-level award.",
+    "tags": [
+      "awards",
+      "recognition"
+    ],
+    "related_info": "He has also won multiple Filmfare Awards South."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6J",
+    "question": "Which movie features Dulquer Salmaan as Sukumara Kuruppu?",
+    "options": [
+      "Kurup",
+      "Kammattipaadam",
+      "Solo",
+      "King of Kotha"
+    ],
+    "answer": "Kurup",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played the infamous fugitive Sukumara Kuruppu in Kurup.",
+    "hint": "The movie shares the character's name.",
+    "tags": [
+      "roles",
+      "biopic"
+    ],
+    "related_info": "Kurup is based on a real-life criminal."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6K",
+    "question": "Which film did Dulquer Salmaan produce and act in 2023?",
+    "options": [
+      "King of Kotha",
+      "Lucky Baskhar",
+      "Solo",
+      "Parava"
+    ],
+    "answer": "King of Kotha",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He was both actor and producer for King of Kotha.",
+    "hint": "It is a gangster drama.",
+    "tags": [
+      "producer",
+      "movies"
+    ],
+    "related_info": "The film was released in 2023."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6M",
+    "question": "Which city was Dulquer Salmaan born in?",
+    "options": [
+      "Kochi",
+      "Chennai",
+      "Mumbai",
+      "Bangalore"
+    ],
+    "answer": "Kochi",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He was born in Kochi, Kerala.",
+    "hint": "It is a major city in Kerala.",
+    "tags": [
+      "personal",
+      "biography"
+    ],
+    "related_info": "Kochi is known as the Queen of the Arabian Sea."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6N",
+    "question": "Which film did Dulquer Salmaan star in with Irrfan Khan?",
+    "options": [
+      "Karwaan",
+      "Kurup",
+      "Solo",
+      "Sita Ramam"
+    ],
+    "answer": "Karwaan",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He starred alongside Irrfan Khan in Karwaan.",
+    "hint": "The film is a road trip comedy.",
+    "tags": [
+      "co-stars",
+      "Bollywood"
+    ],
+    "related_info": "Karwaan was released in 2018."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6P",
+    "question": "What is Dulquer Salmaan's height?",
+    "options": [
+      "5 feet 7 inches",
+      "6 feet",
+      "5 feet 10 inches",
+      "5 feet 5 inches"
+    ],
+    "answer": "5 feet 7 inches",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He is 5 feet 7 inches tall.",
+    "hint": "He is of average height.",
+    "tags": [
+      "personal",
+      "biography"
+    ],
+    "related_info": "His height is approximately 1.70 meters."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6Q",
+    "question": "Which university did Dulquer Salmaan graduate from?",
+    "options": [
+      "Purdue University",
+      "Harvard University",
+      "Delhi University",
+      "Oxford University"
+    ],
+    "answer": "Purdue University",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He holds a business management degree from Purdue University.",
+    "hint": "It is an American university.",
+    "tags": [
+      "education",
+      "background"
+    ],
+    "related_info": "He worked as a business manager in Dubai before acting."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6R",
+    "question": "Which film did Dulquer Salmaan play four different characters?",
+    "options": [
+      "Solo",
+      "Charlie",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "Solo",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played four distinct roles in Solo.",
+    "hint": "The film title means single.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "Solo was released in 2017."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6S",
+    "question": "Which movie is considered a Malayalam neo-noir masterpiece starring Dulquer Salmaan?",
+    "options": [
+      "Kammattipaadam",
+      "Kurup",
+      "Charlie",
+      "Solo"
+    ],
+    "answer": "Kammattipaadam",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kammattipaadam is acclaimed as a neo-noir film.",
+    "hint": "It deals with urban displacement.",
+    "tags": [
+      "genre",
+      "movies"
+    ],
+    "related_info": "He played Krishnan in the film."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6T",
+    "question": "Which film did Dulquer Salmaan star in as Gemini Ganesan?",
+    "options": [
+      "Mahanati",
+      "Sita Ramam",
+      "Karwaan",
+      "Kurup"
+    ],
+    "answer": "Mahanati",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He portrayed Gemini Ganesan in Mahanati.",
+    "hint": "The film is a biopic of actress Savitri.",
+    "tags": [
+      "roles",
+      "biopic"
+    ],
+    "related_info": "Mahanati is a Telugu film."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6V",
+    "question": "Which movie did Dulquer Salmaan star in as Baskhar Kumar?",
+    "options": [
+      "Lucky Baskhar",
+      "King of Kotha",
+      "Solo",
+      "Kali"
+    ],
+    "answer": "Lucky Baskhar",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played the lead role in Lucky Baskhar.",
+    "hint": "The film was released in 2024.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "Lucky Baskhar is a recent release."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6W",
+    "question": "Which film did Dulquer Salmaan play the role of Siddharth?",
+    "options": [
+      "Kali",
+      "Kannum Kannum Kollaiyadithaal",
+      "Solo",
+      "King of Kotha"
+    ],
+    "answer": "Kali",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Siddharth in Kali.",
+    "hint": "The film deals with anger management.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "Kali was released in 2016."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6X",
+    "question": "Which film did Dulquer Salmaan star in as Nikhil Khoda?",
+    "options": [
+      "The Zoya Factor",
+      "Karwaan",
+      "Kurup",
+      "Solo"
+    ],
+    "answer": "The Zoya Factor",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Nikhil Khoda in The Zoya Factor.",
+    "hint": "The film is based on a novel.",
+    "tags": [
+      "roles",
+      "Bollywood"
+    ],
+    "related_info": "The Zoya Factor is a sports romantic comedy."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6Y",
+    "question": "Which film did Dulquer Salmaan make his Tamil debut?",
+    "options": [
+      "Vaayai Moodi Pesavum",
+      "O Kadhal Kanmani",
+      "Solo",
+      "King of Kotha"
+    ],
+    "answer": "Vaayai Moodi Pesavum",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vaayai Moodi Pesavum was his Tamil debut.",
+    "hint": "The film is bilingual.",
+    "tags": [
+      "debut",
+      "Tamil cinema"
+    ],
+    "related_info": "It was shot simultaneously in Malayalam."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A6Z",
+    "question": "Which film did Dulquer Salmaan star in as Balan?",
+    "options": [
+      "100 Days of Love",
+      "Charlie",
+      "Solo",
+      "Kali"
+    ],
+    "answer": "100 Days of Love",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Balan in 100 Days of Love.",
+    "hint": "The film is a romantic comedy.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "It was released in 2015."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A70",
+    "question": "Which film did Dulquer Salmaan play the role of Jones?",
+    "options": [
+      "ABCD: American-Born Confused Desi",
+      "Solo",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "ABCD: American-Born Confused Desi",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Jones in ABCD.",
+    "hint": "The film title is an acronym.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "ABCD was released in 2013."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A71",
+    "question": "Which film did Dulquer Salmaan play the role of Kasim?",
+    "options": [
+      "Neelakasham Pachakadal Chuvanna Bhoomi",
+      "Solo",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "Neelakasham Pachakadal Chuvanna Bhoomi",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Kasim in Neelakasham Pachakadal Chuvanna Bhoomi.",
+    "hint": "The film is a road movie.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "It was released in 2013."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A72",
+    "question": "Which film did Dulquer Salmaan star in as Yaazhan?",
+    "options": [
+      "Hey Sinamika",
+      "Solo",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "Hey Sinamika",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Yaazhan in Hey Sinamika.",
+    "hint": "The film is a romantic drama.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "Hey Sinamika was released in 2022."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A73",
+    "question": "Which film did Dulquer Salmaan play the role of Danny?",
+    "options": [
+      "Chup",
+      "Solo",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "Chup",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Danny in Chup.",
+    "hint": "The film is a thriller.",
+    "tags": [
+      "roles",
+      "Bollywood"
+    ],
+    "related_info": "Chup was released in 2022."
+  },
+  {
+    "questionid": "01KAQ2J9FQCT0CAT8TYR948A74",
+    "question": "Which film did Dulquer Salmaan star in as Mohanlal John Kombanaayil?",
+    "options": [
+      "Oru Yamandan Premakadha",
+      "Solo",
+      "Kali",
+      "King of Kotha"
+    ],
+    "answer": "Oru Yamandan Premakadha",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played Mohanlal John Kombanaayil in Oru Yamandan Premakadha.",
+    "hint": "The film is a comedy.",
+    "tags": [
+      "roles",
+      "movies"
+    ],
+    "related_info": "It was released in 2019."
+  }
+]

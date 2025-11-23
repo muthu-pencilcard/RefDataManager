@@ -1,0 +1,684 @@
+[
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSM",
+    "question": "What is the full name of actor Vijay?",
+    "options": [
+      "Joseph Vijay Chandrasekhar",
+      "Vijay Kumar",
+      "Vijay Sethupathi",
+      "Vijay Antony"
+    ],
+    "answer": "Joseph Vijay Chandrasekhar",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay's full name is Joseph Vijay Chandrasekhar.",
+    "hint": "His first name is Joseph.",
+    "tags": [
+      "biography",
+      "name"
+    ],
+    "related_info": "He is popularly known as Thalapathy."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSN",
+    "question": "In which year was Vijay born?",
+    "options": [
+      "1974",
+      "1980",
+      "1969",
+      "1978"
+    ],
+    "answer": "1974",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay was born in 1974.",
+    "hint": "He was born in the mid-1970s.",
+    "tags": [
+      "biography",
+      "birth"
+    ],
+    "related_info": "His birthday is June 22."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSP",
+    "question": "Which film marked Vijay's debut as a child actor?",
+    "options": [
+      "Vetri",
+      "Naalaiya Theerpu",
+      "Poove Unakkaga",
+      "Ghilli"
+    ],
+    "answer": "Vetri",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay debuted as a child actor in Vetri.",
+    "hint": "The film's name starts with V.",
+    "tags": [
+      "filmography",
+      "debut"
+    ],
+    "related_info": "Vetri was released in 1984."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSQ",
+    "question": "What is Vijay's popular nickname among fans?",
+    "options": [
+      "Thalapathy",
+      "Superstar",
+      "Ulaganayagan",
+      "Powerstar"
+    ],
+    "answer": "Thalapathy",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay is called Thalapathy, meaning commander.",
+    "hint": "It means commander in Tamil.",
+    "tags": [
+      "nickname",
+      "fan culture"
+    ],
+    "related_info": "He is often credited as Thalapathy Vijay."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSR",
+    "question": "Which 2012 film starring Vijay was a major commercial success?",
+    "options": [
+      "Thuppakki",
+      "Kaththi",
+      "Mersal",
+      "Master"
+    ],
+    "answer": "Thuppakki",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Thuppakki was a huge hit in 2012.",
+    "hint": "The title means gun.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": "Directed by AR Murugadoss."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSS",
+    "question": "Who is Vijay's father?",
+    "options": [
+      "S. A. Chandrasekhar",
+      "Kamal Haasan",
+      "Rajinikanth",
+      "Shankar"
+    ],
+    "answer": "S. A. Chandrasekhar",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay's father is S. A. Chandrasekhar, a film director.",
+    "hint": "He is also a director.",
+    "tags": [
+      "family",
+      "biography"
+    ],
+    "related_info": "His mother is Shobha Chandrasekhar."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFST",
+    "question": "Which film gave Vijay his initial breakthrough?",
+    "options": [
+      "Poove Unakkaga",
+      "Ghilli",
+      "Mersal",
+      "Villu"
+    ],
+    "answer": "Poove Unakkaga",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Poove Unakkaga was his breakthrough film.",
+    "hint": "The title means for you only flower.",
+    "tags": [
+      "filmography",
+      "breakthrough"
+    ],
+    "related_info": "Directed by Vikraman."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSV",
+    "question": "In which film did Vijay play a triple role for the first time?",
+    "options": [
+      "Mersal",
+      "Kaththi",
+      "Sarkar",
+      "Theri"
+    ],
+    "answer": "Mersal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mersal featured Vijay in three roles.",
+    "hint": "The title means stunned.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Released in 2017."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSW",
+    "question": "Which movie was Vijay's first as a lead actor?",
+    "options": [
+      "Naalaiya Theerpu",
+      "Ghilli",
+      "Vetri",
+      "Love Today"
+    ],
+    "answer": "Naalaiya Theerpu",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Naalaiya Theerpu was his first lead role.",
+    "hint": "The title means verdict of tomorrow.",
+    "tags": [
+      "filmography",
+      "debut"
+    ],
+    "related_info": "Released in 1992."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSX",
+    "question": "Which 2004 film starring Vijay became the first Tamil film to gross over ₹500 million?",
+    "options": [
+      "Ghilli",
+      "Thirumalai",
+      "Kuruvi",
+      "Vettaikaaran"
+    ],
+    "answer": "Ghilli",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Ghilli was the first Tamil film to cross ₹500 million.",
+    "hint": "The title means risk taker.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": "Directed by S. Dharani."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSY",
+    "question": "Which profession is NOT associated with Vijay?",
+    "options": [
+      "Cricketer",
+      "Actor",
+      "Playback singer",
+      "Dancer"
+    ],
+    "answer": "Cricketer",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay is not a cricketer.",
+    "hint": "He is known for films.",
+    "tags": [
+      "biography",
+      "profession"
+    ],
+    "related_info": "He is also a philanthropist."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFSZ",
+    "question": "Which film featured Vijay in a dual role for the first time?",
+    "options": [
+      "Azhagiya Tamil Magan",
+      "Kaththi",
+      "Mersal",
+      "Villu"
+    ],
+    "answer": "Azhagiya Tamil Magan",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played dual roles in Azhagiya Tamil Magan.",
+    "hint": "The title means handsome Tamil son.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Released in 2007."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT0",
+    "question": "What is the name of Vijay's mother?",
+    "options": [
+      "Shobha Chandrasekhar",
+      "Saranya Ponvannan",
+      "Suhasini",
+      "Revathi"
+    ],
+    "answer": "Shobha Chandrasekhar",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "His mother is Shobha Chandrasekhar.",
+    "hint": "She is a Carnatic singer.",
+    "tags": [
+      "family",
+      "biography"
+    ],
+    "related_info": "She is also a playback singer."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT1",
+    "question": "Which 2014 film had Vijay playing both a thief and an idealist?",
+    "options": [
+      "Kaththi",
+      "Theri",
+      "Sarkar",
+      "Master"
+    ],
+    "answer": "Kaththi",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kaththi featured Vijay in dual roles.",
+    "hint": "The title means knife.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Directed by AR Murugadoss."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT2",
+    "question": "Which of these is NOT a Vijay film?",
+    "options": [
+      "Baahubali",
+      "Mersal",
+      "Ghilli",
+      "Thuppakki"
+    ],
+    "answer": "Baahubali",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Baahubali is not a Vijay film.",
+    "hint": "It is a Telugu blockbuster.",
+    "tags": [
+      "filmography",
+      "trivia"
+    ],
+    "related_info": "Baahubali stars Prabhas."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT3",
+    "question": "What is Vijay's profession besides acting?",
+    "options": [
+      "Playback singer",
+      "Doctor",
+      "Engineer",
+      "Lawyer"
+    ],
+    "answer": "Playback singer",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay is also a playback singer.",
+    "hint": "He has sung in his own films.",
+    "tags": [
+      "biography",
+      "profession"
+    ],
+    "related_info": "He has sung several hit songs."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT4",
+    "question": "Which 2017 film had Vijay playing a magician and a doctor?",
+    "options": [
+      "Mersal",
+      "Theri",
+      "Kaththi",
+      "Sarkar"
+    ],
+    "answer": "Mersal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Mersal, Vijay played multiple roles including a magician.",
+    "hint": "The title means stunned.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Mersal was a box office hit."
+  },
+  {
+    "questionid": "01KAQ89RCJGGMT02QPZXQCHFT5",
+    "question": "Which film is considered Vijay's first commercial blockbuster?",
+    "options": [
+      "Coimbatore Mappillai",
+      "Ghilli",
+      "Mersal",
+      "Master"
+    ],
+    "answer": "Coimbatore Mappillai",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Coimbatore Mappillai was his first blockbuster.",
+    "hint": "The title refers to a groom from a city.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": "Released in 1996."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRQ",
+    "question": "In which year did Vijay act in the film 'Master'?",
+    "options": [
+      "2021",
+      "2019",
+      "2017",
+      "2023"
+    ],
+    "answer": "2021",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Master was released in 2021.",
+    "hint": "It was released after 2020.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": "Directed by Lokesh Kanagaraj."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRR",
+    "question": "Which of these directors has Vijay frequently collaborated with?",
+    "options": [
+      "AR Murugadoss",
+      "Mani Ratnam",
+      "Shankar",
+      "Gautham Menon"
+    ],
+    "answer": "AR Murugadoss",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay has worked with AR Murugadoss on multiple films.",
+    "hint": "He directed Thuppakki and Kaththi.",
+    "tags": [
+      "collaborations",
+      "directors"
+    ],
+    "related_info": "Their films are major hits."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRS",
+    "question": "Which film did Vijay star in alongside Trisha and Prakash Raj?",
+    "options": [
+      "Ghilli",
+      "Mersal",
+      "Theri",
+      "Sarkar"
+    ],
+    "answer": "Ghilli",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Ghilli featured Trisha and Prakash Raj.",
+    "hint": "It was a 2004 blockbuster.",
+    "tags": [
+      "filmography",
+      "co-stars"
+    ],
+    "related_info": "Prakash Raj played the villain."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRT",
+    "question": "Which of these is a political thriller starring Vijay?",
+    "options": [
+      "Sarkar",
+      "Theri",
+      "Villu",
+      "Kuruvi"
+    ],
+    "answer": "Sarkar",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sarkar is a political thriller.",
+    "hint": "The title means government.",
+    "tags": [
+      "filmography",
+      "genre"
+    ],
+    "related_info": "Released in 2018."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRV",
+    "question": "What is the name of Vijay's 2023 film?",
+    "options": [
+      "Leo",
+      "Beast",
+      "Master",
+      "Theri"
+    ],
+    "answer": "Leo",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Leo was released in 2023.",
+    "hint": "The title is a zodiac sign.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": "Directed by Lokesh Kanagaraj."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRW",
+    "question": "Which film had Vijay playing both protagonist and antagonist?",
+    "options": [
+      "Azhagiya Tamil Magan",
+      "Kaththi",
+      "Mersal",
+      "Theri"
+    ],
+    "answer": "Azhagiya Tamil Magan",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played both hero and villain in Azhagiya Tamil Magan.",
+    "hint": "The title means handsome Tamil son.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Released in 2007."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRX",
+    "question": "Which film marked Vijay's collaboration with director Atlee for the first time?",
+    "options": [
+      "Theri",
+      "Mersal",
+      "Bigil",
+      "Sarkar"
+    ],
+    "answer": "Theri",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Theri was Vijay's first film with Atlee.",
+    "hint": "The title means spark.",
+    "tags": [
+      "collaborations",
+      "directors"
+    ],
+    "related_info": "Released in 2016."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRY",
+    "question": "Which of these is NOT a role played by Vijay?",
+    "options": [
+      "Police officer",
+      "Magician",
+      "Doctor",
+      "Astronaut"
+    ],
+    "answer": "Astronaut",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vijay has not played an astronaut.",
+    "hint": "He has played many professions but not this.",
+    "tags": [
+      "roles",
+      "trivia"
+    ],
+    "related_info": "He played a magician in Mersal."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BRZ",
+    "question": "Which film had Vijay in a supporting role with Rajinikanth?",
+    "options": [
+      "Naan Sigappu Manithan",
+      "Ghilli",
+      "Theri",
+      "Mersal"
+    ],
+    "answer": "Naan Sigappu Manithan",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He acted with Rajinikanth in Naan Sigappu Manithan.",
+    "hint": "The title means I am a red man.",
+    "tags": [
+      "filmography",
+      "co-stars"
+    ],
+    "related_info": "Released in 1985."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BS0",
+    "question": "Which 2022 film starred Vijay as Veera Raghavan?",
+    "options": [
+      "Beast",
+      "Leo",
+      "Master",
+      "Sarkar"
+    ],
+    "answer": "Beast",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Beast featured Vijay as Veera Raghavan.",
+    "hint": "The title means a wild animal.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": "Directed by Nelson."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BS1",
+    "question": "Which award did Vijay win for Kadhalukku Mariyadhai?",
+    "options": [
+      "Tamil Nadu State Film Award for Best Actor",
+      "National Award",
+      "Filmfare Award for Best Director",
+      "SIIMA Award for Best Villain"
+    ],
+    "answer": "Tamil Nadu State Film Award for Best Actor",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the Tamil Nadu State Film Award for Best Actor.",
+    "hint": "It is a state-level award.",
+    "tags": [
+      "awards",
+      "filmography"
+    ],
+    "related_info": "Kadhalukku Mariyadhai was released in 1997."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BS2",
+    "question": "Which film did Vijay act in as a passionate singer?",
+    "options": [
+      "Thullatha Manamum Thullum",
+      "Theri",
+      "Ghilli",
+      "Villu"
+    ],
+    "answer": "Thullatha Manamum Thullum",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a singer in Thullatha Manamum Thullum.",
+    "hint": "The title means hearts that do not jump.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "Released in 1999."
+  },
+  {
+    "questionid": "01KAQ89RCKGNBF3EB017Z31BS3",
+    "question": "Which was Vijay's penultimate film before 2025?",
+    "options": [
+      "The Greatest of All Time",
+      "Leo",
+      "Beast",
+      "Master"
+    ],
+    "answer": "The Greatest of All Time",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "The Greatest of All Time is his penultimate film before 2025.",
+    "hint": "The title is abbreviated as GOAT.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": "Released in 2024."
+  }
+]

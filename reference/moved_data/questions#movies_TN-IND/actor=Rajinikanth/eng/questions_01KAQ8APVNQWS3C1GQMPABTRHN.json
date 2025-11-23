@@ -1,0 +1,578 @@
+[
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRGW",
+    "question": "In which year did Rajinikanth start his film career?",
+    "options": [
+      "1973",
+      "1975",
+      "1977",
+      "1979"
+    ],
+    "answer": "1975",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajinikanth's first film was Apoorva Raagangal released in 1975, marking the beginning of his acting career.",
+    "hint": null,
+    "tags": [
+      "career",
+      "filmography",
+      "early career"
+    ],
+    "related_info": "He went on to act in 50 films over four years in multiple languages"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRGX",
+    "question": "What is the name of Rajinikanth's first film?",
+    "options": [
+      "Moondru Mudichu",
+      "Apoorva Raagangal",
+      "Katha Sangama",
+      "Anthuleni Katha"
+    ],
+    "answer": "Apoorva Raagangal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Apoorva Raagangal was Rajinikanth's debut film in 1975, launching his successful acting career.",
+    "hint": null,
+    "tags": [
+      "debut",
+      "filmography",
+      "first film"
+    ],
+    "related_info": "This film marked the beginning of his journey in Tamil cinema"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRGY",
+    "question": "Which Hollywood film did Rajinikanth appear in during the 1980s?",
+    "options": [
+      "Bloodstone",
+      "Marked for Death",
+      "Adventure Home",
+      "Rapid Fire"
+    ],
+    "answer": "Bloodstone",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajinikanth appeared in the English film Bloodstone in 1988, making him one of the early Indian actors in Hollywood.",
+    "hint": null,
+    "tags": [
+      "Hollywood",
+      "international films",
+      "1980s"
+    ],
+    "related_info": "This was a significant milestone for Indian cinema representation in Hollywood"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRGZ",
+    "question": "How many films had Rajinikanth completed by the time he finished Tiger?",
+    "options": [
+      "30 films",
+      "40 films",
+      "50 films",
+      "60 films"
+    ],
+    "answer": "50 films",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Upon completion of Tiger, Rajinikanth had acted in 50 films over a period of four years in four different languages.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "career milestone",
+      "prolific actor"
+    ],
+    "related_info": "This rapid pace demonstrated his popularity across multiple film industries"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH0",
+    "question": "In which film did Rajinikanth play a triple role?",
+    "options": [
+      "Veera",
+      "Rajadhi Raja",
+      "Siva",
+      "Mappillai"
+    ],
+    "answer": "Rajadhi Raja",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajadhi Raja (1989) is one of the films where Rajinikanth played multiple roles, showcasing his versatility as an actor.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "acting roles",
+      "versatility"
+    ],
+    "related_info": "Playing multiple roles became a signature element in several of his films"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH1",
+    "question": "What was Rajinikanth's 125th film?",
+    "options": [
+      "Siva",
+      "Mappillai",
+      "Raja Chinna Roja",
+      "Gair Kanooni"
+    ],
+    "answer": "Siva",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Siva (1989) was marked as Rajinikanth's 125th film, a significant milestone in his prolific career.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "milestone",
+      "career"
+    ],
+    "related_info": "This milestone demonstrated his incredible productivity in the film industry"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH2",
+    "question": "Which film was Rajinikanth's 150th film?",
+    "options": [
+      "Veera",
+      "Baashha",
+      "Aatank Hi Aatank",
+      "Panakkaran"
+    ],
+    "answer": "Aatank Hi Aatank",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Aatank Hi Aatank (1995) was Rajinikanth's 150th film, a Hindi action film that marked another major milestone.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "milestone",
+      "Hindi films"
+    ],
+    "related_info": "By 1995, Rajinikanth had established himself as a major star across multiple film industries"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH3",
+    "question": "In which year did Rajinikanth appear in the film Baashha?",
+    "options": [
+      "1993",
+      "1994",
+      "1995",
+      "1996"
+    ],
+    "answer": "1995",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Baashha was released in 1995, where Rajinikanth played the character Manikam (Manik Baashha).",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "1990s",
+      "Tamil films"
+    ],
+    "related_info": "Baashha became one of his iconic films of the 1990s"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH4",
+    "question": "What character did Rajinikanth play in the 2016 film Kabali?",
+    "options": [
+      "Karikaalan",
+      "Kabali",
+      "Dr. Vaseegaran",
+      "Aaditya"
+    ],
+    "answer": "Kabali",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Kabali (2016), Rajinikanth played the titular character Kabali, a crime boss.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2016",
+      "Tamil films"
+    ],
+    "related_info": "Kabali was a major commercial success and showcased his enduring star power"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH5",
+    "question": "In the 2018 film 2.0, what character did Rajinikanth play?",
+    "options": [
+      "Karikaalan",
+      "Dr. Vaseegaran and Chitti",
+      "Kabali",
+      "Aaditya"
+    ],
+    "answer": "Dr. Vaseegaran and Chitti",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In 2.0 (2018), Rajinikanth played dual roles as Dr. Vaseegaran and the robot Chitti.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2018",
+      "sci-fi",
+      "dual roles"
+    ],
+    "related_info": "This was a sequel to the 2010 film Endhiran with advanced visual effects"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH6",
+    "question": "What was Rajinikanth's character name in the 2018 film Kaala?",
+    "options": [
+      "Karikaalan",
+      "Dr. Vaseegaran",
+      "Kabali",
+      "Aaditya"
+    ],
+    "answer": "Karikaalan",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Kaala (2018), Rajinikanth played the character Karikaalan, a powerful underworld figure.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2018",
+      "Tamil films"
+    ],
+    "related_info": "Kaala was directed by Pa. Ranjith and dealt with social themes"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH7",
+    "question": "In which year did Rajinikanth appear in the film Petta?",
+    "options": [
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "answer": "2019",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Petta was released in 2019, where Rajinikanth played the character Kaali.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2019",
+      "Tamil films"
+    ],
+    "related_info": "Petta was directed by Karthik Subbaraj and was a commercial success"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH8",
+    "question": "What character did Rajinikanth play in the 2020 film Darbar?",
+    "options": [
+      "Kaali",
+      "Aaditya",
+      "Karikaalan",
+      "Kabali"
+    ],
+    "answer": "Aaditya",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Darbar (2020), Rajinikanth played the character Aaditya, a police officer.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2020",
+      "Tamil films"
+    ],
+    "related_info": "Darbar was directed by A. R. Murugadoss and was an action thriller"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRH9",
+    "question": "In which film did Rajinikanth play the character SP V. Athiyan IPS?",
+    "options": [
+      "Jailer",
+      "Vettaiyan",
+      "Lal Salaam",
+      "Coolie"
+    ],
+    "answer": "Vettaiyan",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Vettaiyan (2024), Rajinikanth played SP V. Athiyan IPS, a police officer with the title Vettaiyan.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2024",
+      "Tamil films"
+    ],
+    "related_info": "Vettaiyan was released on October 10, 2024"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHA",
+    "question": "What was Rajinikanth's role in the 2024 film Lal Salaam?",
+    "options": [
+      "Extended Cameo",
+      "Lead Role",
+      "Supporting Role",
+      "Narrator"
+    ],
+    "answer": "Extended Cameo",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Lal Salaam (2024), Rajinikanth appeared in an extended cameo as D. G. Mohideen.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2024",
+      "Tamil films"
+    ],
+    "related_info": "This was a special appearance in a cricket-themed film"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHB",
+    "question": "In which upcoming film is Rajinikanth set to play Tiger Muthuvel Pandian?",
+    "options": [
+      "Coolie",
+      "Jailer 2",
+      "Vettaiyan",
+      "Lal Salaam"
+    ],
+    "answer": "Jailer 2",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Jailer 2 (2026), Rajinikanth will reprise his role as Tiger Muthuvel Pandian, currently in filming.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "upcoming",
+      "2026"
+    ],
+    "related_info": "This is a sequel to the 2023 film Jailer"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHC",
+    "question": "What character does Rajinikanth play in the 2025 film Coolie?",
+    "options": [
+      "Deva",
+      "Tiger Muthuvel Pandian",
+      "SP V. Athiyan IPS",
+      "D. G. Mohideen"
+    ],
+    "answer": "Deva",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "In Coolie (2025), Rajinikanth plays the character Devaraj Deva, released on August 14, 2025.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "2025",
+      "Tamil films"
+    ],
+    "related_info": "Coolie is one of his recent releases showcasing his continued acting career"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHD",
+    "question": "In how many languages has Rajinikanth acted?",
+    "options": [
+      "2 languages",
+      "3 languages",
+      "4 languages",
+      "5 languages"
+    ],
+    "answer": "4 languages",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajinikanth has acted in four languages including Tamil, Telugu, Kannada, and Hindi.",
+    "hint": null,
+    "tags": [
+      "career",
+      "multilingual",
+      "filmography"
+    ],
+    "related_info": "His versatility across languages made him a pan-Indian star"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHE",
+    "question": "Which of these films was Rajinikanth's first Bollywood movie?",
+    "options": [
+      "Geraftaar",
+      "Padikkadavan",
+      "Mr. Bharath",
+      "Dosti"
+    ],
+    "answer": "Geraftaar",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Geraftaar (1985) was one of Rajinikanth's early Hindi films, marking his entry into Bollywood.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "Bollywood",
+      "1980s"
+    ],
+    "related_info": "He appeared in several Hindi films during the 1980s"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHF",
+    "question": "In which film did Rajinikanth co-star with N. T. Rama Rao?",
+    "options": [
+      "Tiger",
+      "Siva",
+      "Mappillai",
+      "Rajadhi Raja"
+    ],
+    "answer": "Tiger",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajinikanth co-starred with N. T. Rama Rao in the film Tiger, a significant collaboration.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "co-stars",
+      "classic films"
+    ],
+    "related_info": "This collaboration was notable in Indian cinema history"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHG",
+    "question": "Is Rajinikanth the first Indian actor to act in four formats?",
+    "options": [
+      "Yes",
+      "No",
+      "Partially",
+      "Unknown"
+    ],
+    "answer": "Yes",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajinikanth is the first Indian actor to act in four formats: black and white, colour, 3D, and motion capture.",
+    "hint": null,
+    "tags": [
+      "career",
+      "achievements",
+      "milestones"
+    ],
+    "related_info": "This demonstrates his adaptability to evolving film technologies"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHH",
+    "question": "Which film was Rajinikanth's first screenplay writing credit?",
+    "options": [
+      "Veera",
+      "Muthu",
+      "Ejaman",
+      "Valli"
+    ],
+    "answer": "Veera",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Veera (1994) was the first film for which Rajinikanth wrote the screenplay.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "screenwriting",
+      "creative roles"
+    ],
+    "related_info": "This showed his involvement beyond acting in film production"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHJ",
+    "question": "In which year was the film Mullum Malarum released?",
+    "options": [
+      "1976",
+      "1977",
+      "1978",
+      "1979"
+    ],
+    "answer": "1978",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mullum Malarum was released in 1978 and is considered one of Rajinikanth's notable performances.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "1970s",
+      "classic films"
+    ],
+    "related_info": "This film showcased his acting prowess in the late 1970s"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHK",
+    "question": "What was the release year of Aarilirunthu Arubathuvarai?",
+    "options": [
+      "1978",
+      "1979",
+      "1980",
+      "1981"
+    ],
+    "answer": "1979",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Aarilirunthu Arubathuvarai was released in 1979, featuring Rajinikanth in a notable role.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "1970s",
+      "Tamil films"
+    ],
+    "related_info": "This film was part of his successful run in the late 1970s"
+  },
+  {
+    "questionid": "01KAQ8APVNQWS3C1GQMPABTRHM",
+    "question": "In which year was the film Johnny released?",
+    "options": [
+      "1978",
+      "1979",
+      "1980",
+      "1981"
+    ],
+    "answer": "1980",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Johnny was released in 1980 and is one of Rajinikanth's notable films from the early 1980s.",
+    "hint": null,
+    "tags": [
+      "filmography",
+      "1980s",
+      "Tamil films"
+    ],
+    "related_info": "This film marked the beginning of a successful decade for Rajinikanth"
+  }
+]

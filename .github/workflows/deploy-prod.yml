@@ -1,0 +1,119 @@
+name: Deploy to Production
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'output/ref_data.json'
+  
+  workflow_dispatch:
+    inputs:
+      skip_tests:
+        description: 'Skip validation tests'
+        type: boolean
+        default: false
+
+jobs:
+  validate:
+    name: Validate Data
+    runs-on: ubuntu-latest
+    if: ${{ !github.event.inputs.skip_tests }}
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Validate JSON
+        run: |
+          # Ensure output directory exists
+          mkdir -p output
+          if [ -f output/ref_data.json ]; then
+            python -c "import json; json.load(open('output/ref_data.json'))"
+          else
+            echo "⚠️ ref_data.json not found, skipping validation"
+          fi
+      
+      - name: Check for duplicates
+        run: |
+          # python scripts/validate-config.py --check-duplicates
+          echo "Validation placeholder"
+      
+      - name: Verify structure
+        run: |
+          # python scripts/validate-config.py --verify-structure
+          echo "Structure verification placeholder"
+
+  deploy:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    needs: validate
+    if: always() && (needs.validate.result == 'success' || needs.validate.result == 'skipped')
+    environment: production
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Extract Configuration
+        run: |
+          chmod +x scripts/extract-config.sh
+          ./scripts/extract-config.sh config/amplify_outputs.dart
+          if [ -f config/amplify_config.env ]; then
+              export $(cat config/amplify_config.env | xargs)
+              echo "API_ID=$API_ID" >> $GITHUB_ENV
+              echo "AWS_REGION=$AWS_REGION" >> $GITHUB_ENV
+              echo "S3_BUCKET=$S3_BUCKET" >> $GITHUB_ENV
+          fi
+      
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID_PROD }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY_PROD }}
+          aws-region: ${{ env.AWS_REGION }}
+      
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: pip install boto3
+      
+      - name: Deploy to DynamoDB
+        run: |
+          python scripts/deploy-to-dynamodb.py \
+            --file output/ref_data.json \
+            --config config/amplify_outputs.dart \
+            --environment prod
+      
+      - name: Upload to S3
+        run: |
+          if [ -f output/ref_data.json ]; then
+              aws s3 cp output/ref_data.json \
+                s3://${{ env.S3_BUCKET }}/data-ref/ref_data.json \
+                --metadata "deployed=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          fi
+      
+      - name: Notify Success
+        if: success()
+        run: |
+          echo "## ✅ Production Deployment Complete" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "**Deployed at:** $(date -u +%Y-%m-%dT%H:%M:%SZ)" >> $GITHUB_STEP_SUMMARY
+          echo "**Region:** ${{ env.AWS_REGION }}" >> $GITHUB_STEP_SUMMARY
+          echo "**DynamoDB Table:** RemRefDataEvent-${{ env.API_ID }}-NONE" >> $GITHUB_STEP_SUMMARY
+          echo "**S3 Bucket:** ${{ env.S3_BUCKET }}" >> $GITHUB_STEP_SUMMARY
+      
+      - name: Notify Failure
+        if: failure()
+        run: |
+          echo "## ❌ Production Deployment Failed" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "Check logs above for details" >> $GITHUB_STEP_SUMMARY

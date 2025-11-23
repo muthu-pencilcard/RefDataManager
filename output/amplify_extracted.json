@@ -1,0 +1,22 @@
+{
+  "amplify": {
+    "appsync": {
+      "url": "https://example.appsync-api.us-east-1.amazonaws.com/graphql",
+      "api_key": "da2-xxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "default_auth": "API_KEY"
+    },
+    "cognito": {
+      "region": "us-east-1",
+      "user_pool_id": "us-east-1_XXXXX"
+    },
+    "buckets": {
+      "default": {
+        "bucket_name": "ref-data-bucket-dev",
+        "region": "us-east-1"
+      }
+    },
+    "models": {},
+    "region": "us-east-1",
+    "app_id": "d1234567890"
+  }
+}

@@ -1,0 +1,14 @@
+# Core dependencies
+boto3>=1.28.0
+botocore>=1.31.0
+
+# AI providers (choose one or both)
+openai>=1.0.0              # For OpenAI and Perplexity
+
+# PDF processing (optional, for context)
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+
+# Utilities
+ulid-py>=1.1.0
+python-dateutil>=2.8.2

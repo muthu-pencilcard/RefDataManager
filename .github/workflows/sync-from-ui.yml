@@ -1,0 +1,53 @@
+name: Sync from Dashboard
+
+on:
+  repository_dispatch:
+    types: [dashboard-update]
+  workflow_dispatch:
+    inputs:
+      changes:
+        description: 'JSON of changes from dashboard'
+        required: true
+        type: string
+
+jobs:
+  sync:
+    name: Sync Dashboard Changes
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Process Dashboard Changes
+        run: |
+          echo '${{ github.event.inputs.changes }}' > /tmp/dashboard_changes.json
+          # Note: sync-from-dashboard.py needs to be created or is assumed to exist
+          # python scripts/sync-from-dashboard.py /tmp/dashboard_changes.json
+          echo "Sync script placeholder"
+      
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: |
+            feat: Dashboard changes
+            
+            Changes synced from admin dashboard
+          branch: dashboard-sync-${{ github.run_number }}
+          title: '📊 Dashboard Update - Review Required'
+          body: |
+            ## Dashboard Changes
+            
+            Changes made via admin dashboard by business users.
+            
+            **Review checklist:**
+            - [ ] Data quality verified
+            - [ ] No duplicates or conflicts
+            - [ ] Ready for deployment
+          labels: dashboard-sync, needs-review

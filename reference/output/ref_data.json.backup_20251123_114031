@@ -1,0 +1,68 @@
+[
+  {
+    "pK": "questions#movies_KL-IND",
+    "sK": "actor=Mohanlal",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies kerala",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_KL-IND/actor=Mohanlal",
+    "desc": {
+      "searchkey": {
+        "primary": "mohanlal actor movies",
+        "secondary": "kerala kl-ind trivia quiz",
+        "full": "mohanlal actor movies kerala kl-ind trivia quiz"
+      },
+      "countryCode": "KL-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-11-22T22:43:02.000Z",
+    "updatedAt": "2025-11-22T22:43:02.000Z"
+  },
+  {
+    "pK": "questions#movies_KL-IND",
+    "sK": "actor=Mammootty",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies kerala",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_KL-IND/actor=Mammootty",
+    "desc": {
+      "searchkey": {
+        "primary": "mammootty actor movies",
+        "secondary": "kerala kl-ind trivia quiz",
+        "full": "mammootty actor movies kerala kl-ind trivia quiz"
+      },
+      "countryCode": "KL-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-11-22T22:43:02.000Z",
+    "updatedAt": "2025-11-22T22:43:02.000Z"
+  },
+  {
+    "pK": "questions#movies_KL-IND",
+    "sK": "actor=Dulquer Salmaan",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies kerala",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_KL-IND/actor=Dulquer Salmaan",
+    "desc": {
+      "searchkey": {
+        "primary": "dulquer salmaan actor movies",
+        "secondary": "kerala kl-ind trivia quiz",
+        "full": "dulquer salmaan actor movies kerala kl-ind trivia quiz"
+      },
+      "countryCode": "KL-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-11-22T22:43:02.000Z",
+    "updatedAt": "2025-11-22T22:43:02.000Z"
+  }
+]

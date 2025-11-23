@@ -1,0 +1,662 @@
+[
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160K",
+    "question": "What is Mammootty's birth name?",
+    "options": [
+      "Muhammad Kutty Panaparambil Ismail",
+      "Mohanlal Viswanathan Nair",
+      "Suresh Gopi",
+      "Dileep Gopalakrishnan"
+    ],
+    "answer": "Muhammad Kutty Panaparambil Ismail",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mammootty was born as Muhammad Kutty Panaparambil Ismail.",
+    "hint": "His real name is different from his stage name.",
+    "tags": [
+      "biography",
+      "personal life"
+    ],
+    "related_info": "He is known professionally as Mammootty."
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160M",
+    "question": "In which year was Mammootty born?",
+    "options": [
+      "1951",
+      "1953",
+      "1960",
+      "1949"
+    ],
+    "answer": "1951",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mammootty was born on September 7, 1951.",
+    "hint": "He was born in the early 1950s.",
+    "tags": [
+      "biography",
+      "personal life"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160N",
+    "question": "Which Indian state is Mammootty originally from?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "answer": "Kerala",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mammootty was born in Kerala, India.",
+    "hint": "He is a Malayalam cinema superstar.",
+    "tags": [
+      "biography",
+      "personal life"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160P",
+    "question": "Mammootty is best known for his work in which film industry?",
+    "options": [
+      "Malayalam",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "answer": "Malayalam",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He is a leading actor in Malayalam cinema.",
+    "hint": "He is called the Mega Star of this industry.",
+    "tags": [
+      "career",
+      "cinema"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160Q",
+    "question": "How many National Film Awards for Best Actor has Mammootty won?",
+    "options": [
+      "Three",
+      "One",
+      "Five",
+      "Two"
+    ],
+    "answer": "Three",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mammootty has won three National Film Awards for Best Actor.",
+    "hint": "It is more than two but less than four.",
+    "tags": [
+      "awards",
+      "career"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160R",
+    "question": "What was Mammootty's first screen appearance?",
+    "options": [
+      "Anubhavangal Paalichakal",
+      "Thrishna",
+      "Athirathram",
+      "Oru Vadakkan Veeragatha"
+    ],
+    "answer": "Anubhavangal Paalichakal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "His first screen appearance was in Anubhavangal Paalichakal in 1971.",
+    "hint": "It was a 1971 film.",
+    "tags": [
+      "career",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160S",
+    "question": "Which 1984 film catapulted Mammootty to superstar status?",
+    "options": [
+      "Athirathram",
+      "Nirakkoottu",
+      "Yathra",
+      "Sandhyakku Virinja Poovu"
+    ],
+    "answer": "Athirathram",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Athirathram made him a superstar in Malayalam cinema.",
+    "hint": "He played a smuggler named Tharadas.",
+    "tags": [
+      "career",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160T",
+    "question": "Who is often mentioned alongside Mammootty as a dominant figure in Malayalam cinema?",
+    "options": [
+      "Mohanlal",
+      "Rajinikanth",
+      "Kamal Haasan",
+      "Suresh Gopi"
+    ],
+    "answer": "Mohanlal",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mohanlal and Mammootty are both dominant figures in Malayalam cinema.",
+    "hint": "He is another superstar from Kerala.",
+    "tags": [
+      "cinema",
+      "contemporaries"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160V",
+    "question": "Which 2022 blockbuster gangster drama did Mammootty headline?",
+    "options": [
+      "Bheeshma Parvam",
+      "Kaathal: The Core",
+      "One",
+      "Bramayugam"
+    ],
+    "answer": "Bheeshma Parvam",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mammootty starred in Bheeshma Parvam in 2022.",
+    "hint": "The title means The Chapter of Bheeshma.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160W",
+    "question": "What role did Mammootty play in the film One (2021)?",
+    "options": [
+      "Kerala's chief minister",
+      "Police officer",
+      "Lawyer",
+      "Smuggler"
+    ],
+    "answer": "Kerala's chief minister",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played the chief minister of Kerala in One.",
+    "hint": "He portrayed a political leader.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160X",
+    "question": "Which film featured Mammootty as a married man who comes out as gay?",
+    "options": [
+      "Kaathal: The Core",
+      "Bramayugam",
+      "Athirathram",
+      "Yathra"
+    ],
+    "answer": "Kaathal: The Core",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kaathal: The Core (2023) featured this bold role.",
+    "hint": "The film's title means love in Tamil.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160Y",
+    "question": "In which year did Mammootty make his debut as a lead actor?",
+    "options": [
+      "1981",
+      "1971",
+      "1984",
+      "1989"
+    ],
+    "answer": "1981",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "His first lead role was in Thrishna (1981).",
+    "hint": "It was in the early 1980s.",
+    "tags": [
+      "career",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF160Z",
+    "question": "Which 1984 film won Mammootty his first Kerala State Film Award for Best Actor?",
+    "options": [
+      "Adiyozhukkukal",
+      "Athirathram",
+      "Nirakkoottu",
+      "Yathra"
+    ],
+    "answer": "Adiyozhukkukal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won his first Kerala State Film Award for Adiyozhukkukal.",
+    "hint": "He played a fisherman returning from prison.",
+    "tags": [
+      "awards",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1610",
+    "question": "What is Mammootty affectionately called by his fans?",
+    "options": [
+      "Mammukka",
+      "Mammootty Sir",
+      "Kutty",
+      "Mega Star"
+    ],
+    "answer": "Mammukka",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Fans affectionately call him Mammukka, meaning Brother Mammootty.",
+    "hint": "It is a term of endearment in Malayalam.",
+    "tags": [
+      "personal life",
+      "fan culture"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1611",
+    "question": "Which 2024 film featured Mammootty in a black-and-white horror role?",
+    "options": [
+      "Bramayugam",
+      "Kaathal: The Core",
+      "One",
+      "Bheeshma Parvam"
+    ],
+    "answer": "Bramayugam",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Bramayugam (2024) is a black-and-white horror film starring Mammootty.",
+    "hint": "The title means The Age of Madness.",
+    "tags": [
+      "filmography",
+      "recent films"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1612",
+    "question": "How many films has Mammootty appeared in during his career?",
+    "options": [
+      "About 400",
+      "About 200",
+      "About 100",
+      "About 50"
+    ],
+    "answer": "About 400",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He has acted in about 400 films across several languages.",
+    "hint": "It is a number close to four hundred.",
+    "tags": [
+      "career",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1613",
+    "question": "Which language is NOT one of the languages Mammootty has acted in?",
+    "options": [
+      "Punjabi",
+      "Malayalam",
+      "Tamil",
+      "Telugu"
+    ],
+    "answer": "Punjabi",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He has not acted in Punjabi films.",
+    "hint": "He mainly acts in South Indian languages.",
+    "tags": [
+      "filmography",
+      "languages"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1614",
+    "question": "What is the meaning of Mammootty's 2023 film title Kaathal?",
+    "options": [
+      "Love",
+      "Courage",
+      "Truth",
+      "Victory"
+    ],
+    "answer": "Love",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kaathal means love in Tamil.",
+    "hint": "It is a common romantic word.",
+    "tags": [
+      "filmography",
+      "language"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1615",
+    "question": "Which 1982 film was a Malayalam remake of Amar Akbar Anthony featuring Mammootty?",
+    "options": [
+      "John Jaffer Janardhanan",
+      "Ee Nadu",
+      "Ahimsa",
+      "Thrishna"
+    ],
+    "answer": "John Jaffer Janardhanan",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a pivotal role in John Jaffer Janardhanan.",
+    "hint": "The film's title has three names.",
+    "tags": [
+      "filmography",
+      "remakes"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1616",
+    "question": "Which director frequently collaborated with Mammootty in the 1980s?",
+    "options": [
+      "I. V. Sasi",
+      "Priyadarshan",
+      "Sathyan Anthikad",
+      "Lal Jose"
+    ],
+    "answer": "I. V. Sasi",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "I. V. Sasi directed many films starring Mammootty.",
+    "hint": "He was a prolific Malayalam director.",
+    "tags": [
+      "filmography",
+      "collaborations"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1617",
+    "question": "Which film earned Mammootty his first Kerala Film Critics Association Award for Best Actor?",
+    "options": [
+      "Ee Nadu",
+      "John Jaffer Janardhanan",
+      "Thrishna",
+      "Ahimsa"
+    ],
+    "answer": "Ee Nadu",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "His role in Ee Nadu won him this award.",
+    "hint": "It was a political drama released in 1982.",
+    "tags": [
+      "awards",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1618",
+    "question": "In which film did Mammootty play a jealous lover, gaining widespread acclaim?",
+    "options": [
+      "Koodevide?",
+      "Visa",
+      "Sandhyakku Virinja Poovu",
+      "Adiyozhukkukal"
+    ],
+    "answer": "Koodevide?",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Koodevide? featured him as a jealous lover.",
+    "hint": "The title means Where Is Your Nest?",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF1619",
+    "question": "Which film did Mammootty star in as a lawyer defending a doctor accused of negligence?",
+    "options": [
+      "Sandhyakku Virinja Poovu",
+      "Visa",
+      "Koodevide?",
+      "Adiyozhukkukal"
+    ],
+    "answer": "Sandhyakku Virinja Poovu",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a lawyer in Sandhyakku Virinja Poovu.",
+    "hint": "The title means The Flower That Bloomed at Twilight.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161A",
+    "question": "Which film did Mammootty star in as a young man struggling to make ends meet?",
+    "options": [
+      "Visa",
+      "Koodevide?",
+      "Sandhyakku Virinja Poovu",
+      "Adiyozhukkukal"
+    ],
+    "answer": "Visa",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Visa featured him as a struggling young man.",
+    "hint": "The film shares its name with a travel document.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161B",
+    "question": "What is Mammootty's profession besides acting?",
+    "options": [
+      "Producer",
+      "Singer",
+      "Dancer",
+      "Writer"
+    ],
+    "answer": "Producer",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He is also a film producer.",
+    "hint": "He helps make films, not just act in them.",
+    "tags": [
+      "career",
+      "other roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161C",
+    "question": "Which 1989 film earned Mammootty the Kerala State Award for Best Actor?",
+    "options": [
+      "Oru Vadakkan Veeragatha",
+      "Mrigayaa",
+      "Mahayanam",
+      "All of these"
+    ],
+    "answer": "All of these",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the award for all three films in 1989.",
+    "hint": "He was recognized for multiple films that year.",
+    "tags": [
+      "awards",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161D",
+    "question": "Which film did Mammootty star in as a police officer whose brother becomes a Naxalite?",
+    "options": [
+      "Ithiri Poove Chuvannapoove",
+      "Adiyozhukkukal",
+      "Athirathram",
+      "Nirakkoottu"
+    ],
+    "answer": "Ithiri Poove Chuvannapoove",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a police officer in Ithiri Poove Chuvannapoove.",
+    "hint": "The title means A Little Flower, A Red Flower.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161E",
+    "question": "Which of the following is NOT a film Mammootty starred in?",
+    "options": [
+      "Baahubali",
+      "Athirathram",
+      "Yathra",
+      "Nirakkoottu"
+    ],
+    "answer": "Baahubali",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Baahubali is not a Mammootty film.",
+    "hint": "This film is a Telugu blockbuster.",
+    "tags": [
+      "filmography",
+      "cinema"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161F",
+    "question": "What is Mammootty's status in Kerala's cultural scene?",
+    "options": [
+      "Cultural icon",
+      "Unknown",
+      "Controversial figure",
+      "Newcomer"
+    ],
+    "answer": "Cultural icon",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He is regarded as a cultural icon in Kerala.",
+    "hint": "He is highly respected and influential.",
+    "tags": [
+      "personal life",
+      "culture"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ2HGCTQSCGYT8VKMSF161G",
+    "question": "Which film did Mammootty star in as a fisherman returning from prison?",
+    "options": [
+      "Adiyozhukkukal",
+      "Athirathram",
+      "Nirakkoottu",
+      "Yathra"
+    ],
+    "answer": "Adiyozhukkukal",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a fisherman in Adiyozhukkukal.",
+    "hint": "This role won him a major award.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  }
+]

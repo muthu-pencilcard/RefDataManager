@@ -1,0 +1,2303 @@
+Date: Fri, 21 Nov 2025 11:24:53 +0000 (UTC)
+Message-ID: <748994942.93.1763724293447@db98de0e4117>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_92_286325357.1763724293447"
+
+------=_Part_92_286325357.1763724293447
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Github Backend Ref Data Repo</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Github Backend Ref Data Repo</h1>
+    <div class=3D"Section1">
+        <h2 id=3D"GithubBackendRefDataRepo-CompleteStructure"><strong>Compl=
+ete Structure</strong></h2>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">app1-de=
+v-refdata/
+=E2=94=9C=E2=94=80=E2=94=80 README.md
+=E2=94=9C=E2=94=80=E2=94=80 .gitignore
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 config/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 amplify_outputs.dart              #=
+ =E2=9C=85 Source of truth (from backend)
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 amplify_extracted.json            #=
+ Auto-generated by improved_config.py
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 README.md
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 tools/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 improved_config.py                #=
+ =E2=AD=90 USE THIS for config extraction
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 get_Amplify_outputs_conf.py       #=
+ Alternative (simpler, less features)
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 enhanced_prompt_multilang.py      #=
+ Generate ref_data
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 enhanced_trivia_generator.py      #=
+ Generate questions (UPDATED to use improved_config)
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 context_metadata.py               #=
+ Process PDFs
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 requirements.txt
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 README.md
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 scripts/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 extract-config.sh                 #=
+ Wrapper script (calls improved_config.py)
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-to-dynamodb.py             #=
+ Deployment script
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 validate-config.py                #=
+ Validation
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 setup.sh                          #=
+ Initial setup
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 output/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 ref_data.json
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 ref_data_delta.json
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 context_index.json
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 amplify_extracted.json            #=
+ Generated by improved_config.py
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 moved_data/                            # Gitign=
+ored
+=E2=94=9C=E2=94=80=E2=94=80 public/assets/data/questions/         # Questio=
+n files
+=E2=94=9C=E2=94=80=E2=94=80 context_input/                         # Source=
+ documents
+=E2=94=9C=E2=94=80=E2=94=80 context_output/                        # Proces=
+sed context (gitignored)
+=E2=94=9C=E2=94=80=E2=94=80 logs/                                  # Gitign=
+ored
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 .github/workflows/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 generate-data.yml
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-dev.yml
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-test.yml
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-prod.yml
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 validate-pr.yml
+=E2=94=82
+=E2=94=94=E2=94=80=E2=94=80 docs/
+    =E2=94=9C=E2=94=80=E2=94=80 SETUP.md
+    =E2=94=9C=E2=94=80=E2=94=80 WORKFLOWS.md
+    =E2=94=9C=E2=94=80=E2=94=80 CONTEXT.md
+    =E2=94=94=E2=94=80=E2=94=80 TROUBLESHOOTING.md</pre>
+</div>
+</div>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=94=A7KeyIntegrationPoints">=F0=9F=
+=94=A7 <strong>Key Integration Points</strong></h2>
+<h3 id=3D"GithubBackendRefDataRepo-1.Updateenhanced_trivia_generator.pytous=
+eimproved_config.py"><strong>1. Update </strong><code>enhanced_trivia_gener=
+ator.py</code><strong> to use </strong><code>improved_config.py</code></h3>
+<p>Add this at the top of <code>enhanced_trivia_generator.py</code>:</p>
+<p>python</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence"># Add a=
+fter other imports
+try:
+    from improved_config import ImprovedPipelineConfig
+    IMPROVED_CONFIG_AVAILABLE =3D True
+except ImportError:
+    IMPROVED_CONFIG_AVAILABLE =3D False
+    print("=E2=9A=A0=EF=B8=8F  improved_config.py not found - using fallbac=
+k config method")</pre>
+</div>
+</div>
+<p>Then update the <code>parse_amplify_config</code> method:</p>
+<p>python</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">def par=
+se_amplify_config(self, amplify_file_path: str) -&gt; Dict[str, Any]:
+    """
+    Parse Amplify configuration - now supports improved_config.py
+    """
+    try:
+        print(f"{SYMBOLS['config']} Parsing Amplify config...")
+       =20
+        # Method 1: Try improved_config.py first (BEST)
+        if IMPROVED_CONFIG_AVAILABLE:
+            try:
+                print(f"{SYMBOLS['info']} Using improved_config.py for auto=
+-extraction...")
+                config_loader =3D ImprovedPipelineConfig(amplify_file_path)
+               =20
+                # Save extracted config for inspection
+                config_loader.save_extracted_config("output/amplify_extract=
+ed.json")
+               =20
+                # Convert to format expected by rest of script
+                amplify_config =3D config_loader.config['amplify']
+               =20
+                converted =3D {
+                    'data': {
+                        'url': amplify_config['appsync']['url'],
+                        'aws_region': amplify_config['region'],
+                        'api_key': amplify_config['appsync']['api_key'],
+                        'default_authorization_type': amplify_config['appsy=
+nc']['default_auth']
+                    },
+                    'auth': {
+                        'user_pool_id': amplify_config['cognito']['user_poo=
+l_id'],
+                        'aws_region': amplify_config['cognito']['region']
+                    },
+                    'storage': {
+                        'aws_region': amplify_config['region'],
+                        'bucket_name': list(amplify_config['buckets'].value=
+s())[0]['bucket_name'] if amplify_config['buckets'] else '',
+                        'buckets': [
+                            {
+                                'name': alias,
+                                'bucket_name': info['bucket_name'],
+                                'aws_region': info['region']
+                            }
+                            for alias, info in amplify_config['buckets'].it=
+ems()
+                        ]
+                    },
+                    '_metadata': {
+                        'app_id': amplify_config['app_id'],
+                        'models': amplify_config['models']
+                    }
+                }
+               =20
+                self.config =3D converted
+                print(f"{SYMBOLS['success']} Config loaded via improved_con=
+fig.py")
+                return converted
+               =20
+            except Exception as e:
+                print(f"{SYMBOLS['warning']} improved_config.py failed: {e}=
+")
+                print(f"{SYMBOLS['info']} Falling back to manual parsing...=
+")
+       =20
+        # Method 2: Check for pre-extracted JSON
+        extracted_path =3D Path("output/amplify_extracted.json")
+        if extracted_path.exists():
+            print(f"{SYMBOLS['info']} Found amplify_extracted.json")
+            with open(extracted_path, 'r', encoding=3D'utf-8') as f:
+                extracted =3D json.load(f)
+           =20
+            # Convert from improved_config format
+            if 'appsync' in extracted and 'buckets' in extracted:
+                # ... (same conversion as above)
+                pass
+       =20
+        # Method 3: Fallback to parsing dart file directly
+        print(f"{SYMBOLS['info']} Parsing {amplify_file_path} directly...")
+        with open(amplify_file_path, 'r', encoding=3D'utf-8') as file:
+            content =3D file.read()
+       =20
+        json_start =3D content.find('{')
+        json_end =3D content.rfind('}') + 1
+        json_str =3D content[json_start:json_end]
+        config =3D json.loads(json_str)
+       =20
+        self.config =3D config
+        print(f"{SYMBOLS['success']} Config parsed from dart file")
+        return config
+       =20
+    except Exception as e:
+        print(f"{SYMBOLS['error']} Config parse failed: {e}")
+        raise</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-2.Createscripts/extract-config.sh(Wrappe=
+r)"><strong>2. Create </strong><code>scripts/extract-config.sh</code><stron=
+g> (Wrapper)</strong></h3>
+<p>bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">#!/bin/=
+bash
+# Wrapper script for config extraction
+
+AMPLIFY_DART=3D"${1:-config/amplify_outputs.dart}"
+
+if [ ! -f "$AMPLIFY_DART" ]; then
+    echo "=E2=9D=8C amplify_outputs.dart not found: $AMPLIFY_DART"
+    echo "Usage: ./scripts/extract-config.sh &lt;path-to-amplify_outputs.da=
+rt&gt;"
+    exit 1
+fi
+
+echo "=F0=9F=94=A7 Extracting configuration..."
+python tools/improved_config.py "$AMPLIFY_DART"
+
+if [ $? -eq 0 ]; then
+    echo "=E2=9C=85 Configuration extracted successfully"
+   =20
+    # Create simplified .env file for GitHub Actions
+    if [ -f "output/amplify_extracted.json" ]; then
+        echo ""
+        echo "=F0=9F=93=9D Generating amplify_config.env..."
+       =20
+        python3 &lt;&lt; 'EOF'
+import json
+with open('output/amplify_extracted.json', 'r') as f:
+    config =3D json.load(f)
+
+with open('config/amplify_config.env', 'w') as f:
+    f.write(f"AWS_REGION=3D{config['region']}\n")
+    f.write(f"API_ID=3D{config['app_id']}\n")
+    f.write(f"APPSYNC_URL=3D{config['appsync']['url']}\n")
+   =20
+    if config['buckets']:
+        first_bucket =3D list(config['buckets'].values())[0]
+        f.write(f"S3_BUCKET=3D{first_bucket['bucket_name']}\n")
+   =20
+    if config['models']:
+        first_model =3D list(config['models'].keys())[0]
+        table_name =3D config['models'][first_model]['table_name']
+        f.write(f"DYNAMODB_TABLE=3D{table_name}\n")
+
+print("=E2=9C=85 Created config/amplify_config.env")
+EOF
+    fi
+else
+    echo "=E2=9D=8C Configuration extraction failed"
+    exit 1
+fi</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-3.Update.github/workflows/generate-data.=
+yml"><strong>3. Update </strong><code>.github/workflows/generate-data.yml</=
+code></h3>
+<p>yaml</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">name: G=
+enerate Reference Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: 'Natural language prompt'
+        required: true
+        type: string
+      environment:
+        description: 'Target environment'
+        required: true
+        type: choice
+        options:
+          - dev
+          - test
+          - prod
+        default: dev
+
+jobs:
+  generate:
+    name: Generate Data with AI
+    runs-on: ubuntu-latest
+   =20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+     =20
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+     =20
+      - name: Install dependencies
+        run: |
+          cd tools
+          pip install -r requirements.txt
+     =20
+      # =E2=AD=90 Use improved_config.py for extraction
+      - name: Extract Amplify Configuration
+        run: |
+          chmod +x scripts/extract-config.sh
+          ./scripts/extract-config.sh config/amplify_outputs.dart
+         =20
+          # Load into environment
+          if [ -f config/amplify_config.env ]; then
+            cat config/amplify_config.env &gt;&gt; $GITHUB_ENV
+          fi
+     =20
+      - name: Validate Configuration
+        run: |
+          echo "=E2=9C=85 Configuration loaded:"
+          echo "  Region: $AWS_REGION"
+          echo "  App ID: $API_ID"
+          echo "  S3 Bucket: $S3_BUCKET"
+     =20
+      - name: Generate Reference Data
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: |
+          cd tools
+          echo "${{ github.event.inputs.prompt }}" | \
+            python enhanced_prompt_multilang.py
+     =20
+      - name: Generate Questions
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: |
+          cd tools
+         =20
+          # Script now uses improved_config.py internally
+          python enhanced_trivia_generator.py \
+            ../config/amplify_outputs.dart \
+            ../output/ref_data_delta.json \
+            ../output/ref_data.json \
+            RemRefDataEvent \
+            remRefDataEvents
+     =20
+      - name: Upload Extracted Config (for debugging)
+        uses: actions/upload-artifact@v4
+        with:
+          name: amplify-config-${{ github.run_number }}
+          path: output/amplify_extracted.json
+     =20
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: |
+            feat: Generated data from AI prompt
+           =20
+            Prompt: ${{ github.event.inputs.prompt }}
+            Environment: ${{ github.event.inputs.environment }}
+            App ID: ${{ env.API_ID }}
+          branch: generated-data-${{ github.run_number }}
+          title: '=F0=9F=A4=96 AI Generated Data - ${{ github.event.inputs.=
+environment }}'
+          body: |
+            ## =F0=9F=A4=96 AI-Generated Data
+           =20
+            **Prompt:** ${{ github.event.inputs.prompt }}
+            **Environment:** ${{ github.event.inputs.environment }}
+            **Generated by:** @${{ github.actor }}
+           =20
+            ### Configuration Used:
+            - **App ID:** ${{ env.API_ID }}
+            - **Region:** ${{ env.AWS_REGION }}
+            - **S3 Bucket:** ${{ env.S3_BUCKET }}
+            - **DynamoDB Table:** ${{ env.DYNAMODB_TABLE }}
+           =20
+            ### Generated Files:
+            - =E2=9C=85 `output/ref_data_delta.json`
+            - =E2=9C=85 `output/ref_data.json`
+            - =E2=9C=85 `public/assets/data/questions/**`
+            - =E2=84=B9=EF=B8=8F `output/amplify_extracted.json` (config sn=
+apshot)
+           =20
+            ### Review Checklist:
+            - [ ] Data quality looks good
+            - [ ] Question counts are correct
+            - [ ] File paths are valid
+            - [ ] Ready to deploy to ${{ github.event.inputs.environment }}=
+</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-4.Updatedtools/requirements.txt"><strong=
+>4. Updated </strong><code>tools/requirements.txt</code></h3>
+<p>txt</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence"># Core =
+dependencies
+boto3&gt;=3D1.28.0
+botocore&gt;=3D1.31.0
+
+# AI providers (choose one or both)
+openai&gt;=3D1.0.0              # For OpenAI and Perplexity
+
+# PDF processing (optional, for context)
+PyPDF2&gt;=3D3.0.0
+python-docx&gt;=3D0.8.11
+
+# Utilities
+ulid-py&gt;=3D1.1.0
+python-dateutil&gt;=3D2.8.2</pre>
+</div>
+</div>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=8E=AFWhyThisApproachisBest">=F0=
+=9F=8E=AF <strong>Why This Approach is Best</strong></h2>
+<h3 id=3D"GithubBackendRefDataRepo-=E2=9C=85Benefits:">=E2=9C=85 <strong>Be=
+nefits:</strong></h3>
+<ol start=3D"1">
+<li>
+<p><strong>Single Source of Truth</strong></p>
+<ul>
+<li>
+<p><code>amplify_outputs.dart</code> is the <strong>only</strong> manual co=
+nfig needed</p></li>
+<li>
+<p>Everything else auto-extracted</p></li>
+</ul></li>
+<li>
+<p><strong>No Hardcoding</strong></p>
+<ul>
+<li>
+<p>Model names discovered automatically</p></li>
+<li>
+<p>Bucket aliases discovered automatically</p></li>
+<li>
+<p>No need to update pipeline when adding new models/buckets</p></li>
+</ul></li>
+<li>
+<p><strong>Error Prevention</strong></p>
+<ul>
+<li>
+<p>Can't have mismatched configs</p></li>
+<li>
+<p>Validation happens at extraction time</p></li>
+<li>
+<p>Clear error messages</p></li>
+</ul></li>
+<li>
+<p><strong>Multi-Environment Support</strong></p>
+<ul>
+<li>
+<p>Same scripts work for dev/test/prod</p></li>
+<li>
+<p>Just swap the <code>amplify_outputs.dart</code> file</p></li>
+<li>
+<p>Config extraction handles differences</p></li>
+</ul></li>
+<li>
+<p><strong>Developer Experience</strong></p>
+<ul>
+<li>
+<p>Clear visibility into what's configured</p></li>
+<li>
+<p>JSON output for debugging</p></li>
+<li>
+<p>Summary display shows everything</p></li>
+</ul></li>
+</ol>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=9A=80UsageWorkflow">=F0=9F=9A=80 =
+<strong>Usage Workflow</strong></h2>
+<h3 id=3D"GithubBackendRefDataRepo-ForLocalDevelopment:"><strong>For Local =
+Development:</strong></h3>
+<p>bash</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence"># 1. Co=
+py config from backend
+cp ~/backend/amplify_outputs.dart config/
+
+# 2. Extract configuration
+./scripts/extract-config.sh
+
+# 3. Generate data
+cd tools
+python enhanced_prompt_multilang.py
+
+# 4. Generate questions (uses improved_config.py automatically)
+python enhanced_trivia_generator.py \
+  ../config/amplify_outputs.dart \
+  ../output/ref_data_delta.json \
+  ../output/ref_data.json</pre>
+</div>
+</div>
+<h3 id=3D"GithubBackendRefDataRepo-ForCI/CD(GitHubActions):"><strong>For CI=
+/CD (GitHub Actions):</strong></h3>
+<ol start=3D"1">
+<li>
+<p><strong>Trigger "Generate Reference Data" workflow</strong></p></li>
+<li>
+<p>Enter natural language prompt</p></li>
+<li>
+<p>Review generated PR</p></li>
+<li>
+<p>Merge to auto-deploy</p></li>
+</ol>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=8E=AFBestPractice:RecommendedAppr=
+oach">=F0=9F=8E=AF <strong>Best Practice: Recommended Approach</strong></h2=
+>
+<p>This structure gives you:</p>
+<ol start=3D"1">
+<li>
+<p><strong>=E2=9C=85 User-Friendly Review</strong></p>
+<ul>
+<li>
+<p>Clear PR diffs showing exactly what was generated</p></li>
+<li>
+<p>Comments with AI prompts and context</p></li>
+<li>
+<p>Quality scores visible in PR description</p></li>
+</ul></li>
+<li>
+<p><strong>=E2=9C=85 Easy Updates</strong></p>
+<ul>
+<li>
+<p>Just copy new <code>amplify_outputs.json</code> after backend changes</p=
+></li>
+<li>
+<p>Auto-extraction handles the rest</p></li>
+<li>
+<p>No manual secret updates needed</p></li>
+</ul></li>
+<li>
+<p><strong>=E2=9C=85 CI/CD Ready</strong></p>
+<ul>
+<li>
+<p>Workflow dispatch for AI generation</p></li>
+<li>
+<p>Auto-deployment on merge</p></li>
+<li>
+<p>Environment-specific deployments</p></li>
+</ul></li>
+<li>
+<p><strong>=E2=9C=85 Frontend Compatible</strong></p>
+<ul>
+<li>
+<p>Same <code>amplify_outputs.json</code> used everywhere</p></li>
+<li>
+<p>File structure matches S3 exactly</p></li>
+<li>
+<p>No path translation needed</p></li>
+</ul></li>
+<li>
+<p><strong>=E2=9C=85 Context-Aware</strong></p>
+<ul>
+<li>
+<p>PDF processing pipeline included</p></li>
+<li>
+<p>Quality-scored context</p></li>
+<li>
+<p>Fast O(1) lookups</p></li>
+</ul></li>
+</ol>
+<p>This is the <strong>complete, production-ready structure</strong> for yo=
+ur RefData repository! =F0=9F=9A=80</p>
+<p></p>
+<p></p>
+<h1 id=3D"GithubBackendRefDataRepo-RefDashboard">Ref Dashboard</h1>
+<h1 id=3D"GithubBackendRefDataRepo-CompleteBusinessUserSolution:RefDataAdmi=
+nDashboard">Complete Business User Solution: RefData Admin Dashboard</h1>
+<p>I've created a <strong>full-featured web dashboard</strong> that allows =
+business users to:</p>
+<ul>
+<li>
+<p>=E2=9C=85 <strong>Browse &amp; Edit</strong> - Search, filter, add, upda=
+te, delete reference data</p></li>
+<li>
+<p>=E2=9C=85 <strong>AI Generate</strong> - Natural language =E2=86=92 inst=
+ant data generation</p></li>
+<li>
+<p>=E2=9C=85 <strong>Review Changes</strong> - See pending changes before c=
+reating PR</p></li>
+<li>
+<p>=E2=9C=85 <strong>Deploy</strong> - Create pull requests for production =
+deployment</p></li>
+</ul>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=8F=97=EF=B8=8FCompleteArchitectur=
+e">=F0=9F=8F=97=EF=B8=8F <strong>Complete Architecture</strong></h2>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">=E2=94=
+=8C=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=90
+=E2=94=82                    Business User (Browser)                   =E2=
+=94=82
+=E2=94=82                  https://refdata-admin.app.com               =E2=
+=94=82
+=E2=94=94=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=AC=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=98
+                         =E2=94=82
+                         =E2=96=BC
+=E2=94=8C=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=90
+=E2=94=82              React Admin Dashboard (Artifact Above)          =E2=
+=94=82
+=E2=94=82  =E2=80=A2 Browse/Search/Edit UI                                 =
+    =E2=94=82
+=E2=94=82  =E2=80=A2 AI Generation Interface                               =
+    =E2=94=82
+=E2=94=82  =E2=80=A2 Change Review System                                  =
+    =E2=94=82
+=E2=94=82  =E2=80=A2 Claude Storage API (shared data)                      =
+    =E2=94=82
+=E2=94=94=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=AC=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=98
+                         =E2=94=82
+                         =E2=96=BC
+=E2=94=8C=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=90
+=E2=94=82                    GitHub Repository                         =E2=
+=94=82
+=E2=94=82                  app1-dev-refdata/                           =E2=
+=94=82
+=E2=94=82                                                              =E2=
+=94=82
+=E2=94=82  =E2=80=A2 .github/workflows/sync-from-ui.yml  =E2=86=90 Auto-syn=
+c          =E2=94=82
+=E2=94=82  =E2=80=A2 .github/workflows/deploy-prod.yml   =E2=86=90 Auto-dep=
+loy        =E2=94=82
+=E2=94=82  =E2=80=A2 output/ref_data.json                =E2=86=90 Source o=
+f truth    =E2=94=82
+=E2=94=94=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=AC=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=98
+                          =E2=94=82
+                          =E2=96=BC
+=E2=94=8C=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=90
+=E2=94=82                   AWS Infrastructure                         =E2=
+=94=82
+=E2=94=82  =E2=80=A2 DynamoDB (RemRefDataEvent table)                      =
+   =E2=94=82
+=E2=94=82  =E2=80=A2 S3 (Question files)                                   =
+    =E2=94=82
+=E2=94=82  =E2=80=A2 Amplify (Frontend config)                             =
+   =E2=94=82
+=E2=94=94=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=
+=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=
+=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=80=E2=
+=94=80=E2=94=80=E2=94=80=E2=94=80=E2=94=98</pre>
+</div>
+</div>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=93=81UpdatedCompleteRepositoryStr=
+ucture">=F0=9F=93=81 <strong>Updated Complete Repository Structure</strong>=
+</h2>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">app1-de=
+v-refdata/
+=E2=94=9C=E2=94=80=E2=94=80 README.md
+=E2=94=9C=E2=94=80=E2=94=80 .gitignore
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 admin-dashboard/                      # =F0=9F=
+=86=95 Business User UI
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 index.html                        #=
+ Dashboard entry point
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 components/
+=E2=94=82   =E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 Dashboard.jsx          =
+       # Main dashboard (artifact)
+=E2=94=82   =E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 BrowseTab.jsx          =
+       # Data browsing
+=E2=94=82   =E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 AITab.jsx              =
+       # AI generation
+=E2=94=82   =E2=94=82   =E2=94=94=E2=94=80=E2=94=80 ChangesTab.jsx         =
+       # PR management
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 api/
+=E2=94=82   =E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 github.js              =
+       # GitHub API integration
+=E2=94=82   =E2=94=82   =E2=94=94=E2=94=80=E2=94=80 storage.js             =
+       # Storage wrapper
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 README.md
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 config/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 amplify_outputs.dart              #=
+ From backend
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 amplify_extracted.json            #=
+ Auto-generated
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 dashboard_config.json             #=
+ =F0=9F=86=95 Dashboard settings
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 tools/                                 # Python=
+ automation
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 improved_config.py
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 enhanced_prompt_multilang.py
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 enhanced_trivia_generator.py
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 context_metadata.py
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 requirements.txt
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 scripts/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 extract-config.sh
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-to-dynamodb.py
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 sync-from-dashboard.py            #=
+ =F0=9F=86=95 Sync UI changes
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 setup.sh
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 output/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 ref_data.json                     #=
+ Master data
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 ref_data_delta.json               #=
+ Pending changes
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 amplify_extracted.json
+=E2=94=82
+=E2=94=9C=E2=94=80=E2=94=80 .github/workflows/
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 sync-from-ui.yml                  #=
+ =F0=9F=86=95 Dashboard =E2=86=92 GitHub
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-dev.yml
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-test.yml
+=E2=94=82   =E2=94=9C=E2=94=80=E2=94=80 deploy-prod.yml
+=E2=94=82   =E2=94=94=E2=94=80=E2=94=80 validate-pr.yml
+=E2=94=82
+=E2=94=94=E2=94=80=E2=94=80 docs/
+    =E2=94=9C=E2=94=80=E2=94=80 SETUP.md
+    =E2=94=9C=E2=94=80=E2=94=80 DASHBOARD_GUIDE.md                # =F0=9F=
+=86=95 User guide
+    =E2=94=94=E2=94=80=E2=94=80 DEPLOYMENT.md</pre>
+</div>
+</div>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=9A=80ImplementationSteps">=F0=9F=
+=9A=80 <strong>Implementation Steps</strong></h2>
+<h3 id=3D"GithubBackendRefDataRepo-Step1:DeployAdminDashboard"><strong>Step=
+ 1: Deploy Admin Dashboard</strong></h3>
+<h4 id=3D"GithubBackendRefDataRepo-admin-dashboard/index.html"><code>admin-=
+dashboard/index.html</code></h4>
+<p>html</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">&lt;!DO=
+CTYPE html&gt;
+&lt;html lang=3D"en"&gt;
+&lt;head&gt;
+  &lt;meta charset=3D"UTF-8"&gt;
+  &lt;meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0"&gt;
+  &lt;title&gt;RefData Admin Dashboard&lt;/title&gt;
+  &lt;script crossorigin src=3D"https://unpkg.com/react@18/umd/react.produc=
+tion.min.js"&gt;&lt;/script&gt;
+  &lt;script crossorigin src=3D"https://unpkg.com/react-dom@18/umd/react-do=
+m.production.min.js"&gt;&lt;/script&gt;
+  &lt;script src=3D"https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+  &lt;script src=3D"https://unpkg.com/lucide@latest"&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div id=3D"root"&gt;&lt;/div&gt;
+ =20
+  &lt;!-- Storage API Wrapper --&gt;
+  &lt;script&gt;
+    window.storage =3D {
+      async get(key, shared =3D false) {
+        try {
+          const fullKey =3D shared ? `shared:${key}` : `user:${key}`;
+          const value =3D localStorage.getItem(fullKey);
+          return value ? { key, value, shared } : null;
+        } catch (error) {
+          console.error('Storage get error:', error);
+          throw error;
+        }
+      },
+     =20
+      async set(key, value, shared =3D false) {
+        try {
+          const fullKey =3D shared ? `shared:${key}` : `user:${key}`;
+          localStorage.setItem(fullKey, value);
+          return { key, value, shared };
+        } catch (error) {
+          console.error('Storage set error:', error);
+          throw error;
+        }
+      },
+     =20
+      async delete(key, shared =3D false) {
+        try {
+          const fullKey =3D shared ? `shared:${key}` : `user:${key}`;
+          localStorage.removeItem(fullKey);
+          return { key, deleted: true, shared };
+        } catch (error) {
+          console.error('Storage delete error:', error);
+          throw error;
+        }
+      }
+    };
+  &lt;/script&gt;
+ =20
+  &lt;!-- Mount React App (paste artifact code here as &lt;script type=3D"t=
+ext/babel"&gt;) --&gt;
+  &lt;script type=3D"text/babel" src=3D"components/Dashboard.jsx"&gt;&lt;/s=
+cript&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-Step2:GitHubAPIIntegration"><strong>Step=
+ 2: GitHub API Integration</strong></h3>
+<h4 id=3D"GithubBackendRefDataRepo-admin-dashboard/api/github.js"><code>adm=
+in-dashboard/api/github.js</code></h4>
+<p>javascript</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">// GitH=
+ub API wrapper for creating PRs
+class GitHubAPI {
+  constructor(token, owner, repo) {
+    this.token =3D token;
+    this.owner =3D owner;
+    this.repo =3D repo;
+    this.baseURL =3D 'https://api.github.com';
+  }
+
+  async createPullRequest(changes, title, body) {
+    try {
+      // 1. Get the default branch SHA
+      const mainBranch =3D await this.getBranch('main');
+     =20
+      // 2. Create a new branch
+      const branchName =3D `refdata-update-${Date.now()}`;
+      await this.createBranch(branchName, mainBranch.commit.sha);
+     =20
+      // 3. Update ref_data.json on the new branch
+      const refDataContent =3D await window.storage.get('ref_data', true);
+      const content =3D btoa(refDataContent.value); // Base64 encode
+     =20
+      await this.updateFile(
+        'output/ref_data.json',
+        content,
+        `Update reference data - ${changes.length} changes`,
+        branchName
+      );
+     =20
+      // 4. Create pull request
+      const pr =3D await fetch(`${this.baseURL}/repos/${this.owner}/${this.=
+repo}/pulls`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `token ${this.token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          title,
+          body,
+          head: branchName,
+          base: 'main'
+        })
+      });
+     =20
+      return await pr.json();
+    } catch (error) {
+      console.error('Failed to create PR:', error);
+      throw error;
+    }
+  }
+
+  async getBranch(branchName) {
+    const response =3D await fetch(
+      `${this.baseURL}/repos/${this.owner}/${this.repo}/branches/${branchNa=
+me}`,
+      {
+        headers: { 'Authorization': `token ${this.token}` }
+      }
+    );
+    return await response.json();
+  }
+
+  async createBranch(branchName, sha) {
+    const response =3D await fetch(
+      `${this.baseURL}/repos/${this.owner}/${this.repo}/git/refs`,
+      {
+        method: 'POST',
+        headers: {
+          'Authorization': `token ${this.token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          ref: `refs/heads/${branchName}`,
+          sha
+        })
+      }
+    );
+    return await response.json();
+  }
+
+  async updateFile(path, content, message, branch) {
+    // Get current file SHA if exists
+    let sha =3D null;
+    try {
+      const existing =3D await fetch(
+        `${this.baseURL}/repos/${this.owner}/${this.repo}/contents/${path}?=
+ref=3D${branch}`,
+        {
+          headers: { 'Authorization': `token ${this.token}` }
+        }
+      );
+      const data =3D await existing.json();
+      sha =3D data.sha;
+    } catch (error) {
+      // File doesn't exist, that's ok
+    }
+
+    const response =3D await fetch(
+      `${this.baseURL}/repos/${this.owner}/${this.repo}/contents/${path}`,
+      {
+        method: 'PUT',
+        headers: {
+          'Authorization': `token ${this.token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          message,
+          content,
+          branch,
+          ...(sha &amp;&amp; { sha })
+        })
+      }
+    );
+   =20
+    return await response.json();
+  }
+}
+
+// Initialize GitHub API
+window.githubAPI =3D new GitHubAPI(
+  'YOUR_GITHUB_PAT', // Set this in config
+  'your-org',
+  'app1-dev-refdata'
+);</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-Step3:SyncWorkflow"><strong>Step 3: Sync=
+ Workflow</strong></h3>
+<h4 id=3D"GithubBackendRefDataRepo-.github/workflows/sync-from-ui.yml"><cod=
+e>.github/workflows/sync-from-ui.yml</code></h4>
+<p>yaml</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">name: S=
+ync from Dashboard
+
+on:
+  repository_dispatch:
+    types: [dashboard-update]
+  workflow_dispatch:
+    inputs:
+      changes:
+        description: 'JSON of changes from dashboard'
+        required: true
+        type: string
+
+jobs:
+  sync:
+    name: Sync Dashboard Changes
+    runs-on: ubuntu-latest
+   =20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+     =20
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+     =20
+      - name: Process Dashboard Changes
+        run: |
+          echo '${{ github.event.inputs.changes }}' &gt; /tmp/dashboard_cha=
+nges.json
+          python scripts/sync-from-dashboard.py /tmp/dashboard_changes.json
+     =20
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: |
+            feat: Dashboard changes
+           =20
+            Changes synced from admin dashboard
+          branch: dashboard-sync-${{ github.run_number }}
+          title: '=F0=9F=93=8A Dashboard Update - Review Required'
+          body: |
+            ## Dashboard Changes
+           =20
+            Changes made via admin dashboard by business users.
+           =20
+            **Review checklist:**
+            - [ ] Data quality verified
+            - [ ] No duplicates or conflicts
+            - [ ] Ready for deployment
+          labels: dashboard-sync, needs-review</pre>
+</div>
+</div>
+<hr>
+<h3 id=3D"GithubBackendRefDataRepo-Step4:DeploymentWorkflow"><strong>Step 4=
+: Deployment Workflow</strong></h3>
+<h4 id=3D"GithubBackendRefDataRepo-.github/workflows/deploy-prod.yml"><code=
+>.github/workflows/deploy-prod.yml</code></h4>
+<p>yaml</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">name: D=
+eploy to Production
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'output/ref_data.json'
+ =20
+  workflow_dispatch:
+    inputs:
+      skip_tests:
+        description: 'Skip validation tests'
+        type: boolean
+        default: false
+
+jobs:
+  validate:
+    name: Validate Data
+    runs-on: ubuntu-latest
+    if: ${{ !github.event.inputs.skip_tests }}
+   =20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+     =20
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+     =20
+      - name: Validate JSON
+        run: |
+          python -c "import json; json.load(open('output/ref_data.json'))"
+     =20
+      - name: Check for duplicates
+        run: |
+          python scripts/validate-config.py --check-duplicates
+     =20
+      - name: Verify structure
+        run: |
+          python scripts/validate-config.py --verify-structure
+
+  deploy:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    needs: validate
+    if: always() &amp;&amp; (needs.validate.result =3D=3D 'success' || need=
+s.validate.result =3D=3D 'skipped')
+    environment: production
+   =20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+     =20
+      - name: Extract Configuration
+        run: |
+          chmod +x scripts/extract-config.sh
+          ./scripts/extract-config.sh config/amplify_outputs.dart
+          export $(cat config/amplify_config.env | xargs)
+          echo "API_ID=3D$API_ID" &gt;&gt; $GITHUB_ENV
+          echo "AWS_REGION=3D$AWS_REGION" &gt;&gt; $GITHUB_ENV
+          echo "S3_BUCKET=3D$S3_BUCKET" &gt;&gt; $GITHUB_ENV
+     =20
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID_PROD }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY_PROD }}
+          aws-region: ${{ env.AWS_REGION }}
+     =20
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+     =20
+      - name: Install dependencies
+        run: pip install boto3
+     =20
+      - name: Deploy to DynamoDB
+        run: |
+          python scripts/deploy-to-dynamodb.py \
+            --file output/ref_data.json \
+            --config config/amplify_outputs.dart \
+            --environment prod
+     =20
+      - name: Upload to S3
+        run: |
+          aws s3 cp output/ref_data.json \
+            s3://${{ env.S3_BUCKET }}/data-ref/ref_data.json \
+            --metadata "deployed=3D$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+     =20
+      - name: Notify Success
+        if: success()
+        run: |
+          echo "## =E2=9C=85 Production Deployment Complete" &gt;&gt; $GITH=
+UB_STEP_SUMMARY
+          echo "" &gt;&gt; $GITHUB_STEP_SUMMARY
+          echo "**Deployed at:** $(date -u +%Y-%m-%dT%H:%M:%SZ)" &gt;&gt; $=
+GITHUB_STEP_SUMMARY
+          echo "**Region:** ${{ env.AWS_REGION }}" &gt;&gt; $GITHUB_STEP_SU=
+MMARY
+          echo "**DynamoDB Table:** RemRefDataEvent-${{ env.API_ID }}-NONE"=
+ &gt;&gt; $GITHUB_STEP_SUMMARY
+          echo "**S3 Bucket:** ${{ env.S3_BUCKET }}" &gt;&gt; $GITHUB_STEP_=
+SUMMARY
+     =20
+      - name: Notify Failure
+        if: failure()
+        run: |
+          echo "## =E2=9D=8C Production Deployment Failed" &gt;&gt; $GITHUB=
+_STEP_SUMMARY
+          echo "" &gt;&gt; $GITHUB_STEP_SUMMARY
+          echo "Check logs above for details" &gt;&gt; $GITHUB_STEP_SUMMARY
+```
+
+---
+
+## =F0=9F=93=98 **User Guide**
+
+### **For Business Users:**
+
+#### **1. Access Dashboard**
+```
+https://your-domain.com/admin-dashboard/
+```
+
+#### **2. Browse &amp; Edit Data**
+- **Search** - Find items by PK, SK, category, or keywords
+- **Filter** - By content category (trivia, academic, exam, cert)
+- **Add** - Click "+ Add New" button
+- **Edit** - Click edit icon, modify fields, save
+- **Delete** - Click trash icon, confirm
+
+#### **3. Generate with AI**
+1. Switch to "AI Generate" tab
+2. Enter natural language prompt:
+```
+   Add top 5 Tamil actors from Tamil Nadu</pre>
+</div>
+</div>
+<ol start=3D"3">
+<li>
+<p>Click "Generate with AI"</p></li>
+<li>
+<p>Review generated items in Browse tab</p></li>
+<li>
+<p>Edit if needed</p></li>
+</ol>
+<h4 id=3D"GithubBackendRefDataRepo-4.Review&amp;Deploy"><strong>4. Review &=
+amp; Deploy</strong></h4>
+<ol start=3D"1">
+<li>
+<p>Switch to "Pending Changes" tab</p></li>
+<li>
+<p>Review all changes made</p></li>
+<li>
+<p>Click "Create Pull Request"</p></li>
+<li>
+<p>Wait for technical review</p></li>
+<li>
+<p>Once approved =E2=86=92 auto-deploys to production</p></li>
+</ol>
+<hr>
+<h2 id=3D"GithubBackendRefDataRepo-=F0=9F=94=90SecuritySetup">=F0=9F=94=90 =
+<strong>Security Setup</strong></h2>
+<h3 id=3D"GithubBackendRefDataRepo-GitHubPersonalAccessToken(PAT)"><strong>=
+GitHub Personal Access Token (PAT)</strong></h3>
+<ol start=3D"1">
+<li>
+<p>Go to GitHub Settings =E2=86=92 Developer Settings =E2=86=92 Personal Ac=
+cess Tokens</p></li>
+<li>
+<p>Create token with permissions:</p>
+<ul>
+<li>
+<p><code>repo</code> (full control)</p></li>
+<li>
+<p><code>workflow</code></p></li>
+</ul></li>
+<li>
+<p>Add as GitHub Secret: <code>DASHBOARD_GITHUB_TOKEN</code></p></li>
+</ol>
+<h3 id=3D"GithubBackendRefDataRepo-ConfigureDashboard"><strong>Configure Da=
+shboard</strong></h3>
+<h4 id=3D"GithubBackendRefDataRepo-config/dashboard_config.json"><code>conf=
+ig/dashboard_config.json</code></h4>
+<p>json</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">{
+  "github": {
+    "owner": "your-org",
+    "repo": "app1-dev-refdata",
+    "token": "${{ secrets.DASHBOARD_GITHUB_TOKEN }}"
+  },
+  "authentication": {
+    "provider": "cognito",
+    "userPoolId": "us-east-1_XXXXX",
+    "allowedRoles": ["Admin", "DataManager"]
+  },
+  "features": {
+    "aiGeneration": true,
+    "directEdit": true,
+    "bulkImport": true
+  }
+}
+```
+
+---
+
+## =F0=9F=8E=AF **Complete Workflow Example**
+```
+Business User Journey:
+=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=
+=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=
+=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=
+=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=
+=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=
+=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=
+=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=95=90=E2=
+=95=90
+
+1=EF=B8=8F=E2=83=A3  User logs into dashboard
+    =E2=86=92 https://refdata-admin.app.com
+
+2=EF=B8=8F=E2=83=A3  User searches for "Tamil actors"
+    =E2=86=92 Sees existing entries
+    =E2=86=92 Clicks "+ Add New"
+
+3=EF=B8=8F=E2=83=A3  User fills form:
+    PK: questions#movies_TN-IND
+    SK: actor=3DVijay Sethupathi
+    Category: trivia
+    Country: TN-IND
+
+4=EF=B8=8F=E2=83=A3  OR User uses AI:
+    Prompt: "Add 3 more popular Tamil actors"
+    =E2=86=92 AI generates complete JSON
+    =E2=86=92 User reviews and approves
+
+5=EF=B8=8F=E2=83=A3  User switches to "Pending Changes"
+    =E2=86=92 Sees 4 new entries
+    =E2=86=92 Clicks "Create Pull Request"
+
+6=EF=B8=8F=E2=83=A3  GitHub creates PR automatically
+    =E2=86=92 Technical reviewer gets notified
+    =E2=86=92 Reviewer checks data quality
+    =E2=86=92 Approves PR
+
+7=EF=B8=8F=E2=83=A3  Auto-deployment triggers:
+    =E2=86=92 Extracts config
+    =E2=86=92 Deploys to DynamoDB
+    =E2=86=92 Uploads to S3
+    =E2=86=92 Sends notification
+
+8=EF=B8=8F=E2=83=A3  Data live in production! =E2=9C=85
+    =E2=86=92 Mobile app fetches new data
+    =E2=86=92 Questions generated automatically</pre>
+</div>
+</div>
+<hr>
+<p>This complete solution gives business users <strong>full self-service ca=
+pabilities</strong> while maintaining <strong>technical oversight through P=
+Rs</strong> and <strong>automatic deployment to production</strong>! =F0=9F=
+=9A=80</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">import =
+React, { useState, useEffect } from 'react';
+import { Upload, Save, Trash2, Edit, Plus, GitBranch, Send, FileText, Zap, =
+Database, CheckCircle, AlertCircle, Clock, Search, Filter, Tag } from 'luci=
+de-react';
+
+const API_BASE =3D 'https://api.anthropic.com/v1/messages';
+
+const RefDataAdminDashboard =3D () =3D&gt; {
+  const [activeTab, setActiveTab] =3D useState('browse');
+  const [refData, setRefData] =3D useState([]);
+  const [filteredData, setFilteredData] =3D useState([]);
+  const [selectedItem, setSelectedItem] =3D useState(null);
+  const [editMode, setEditMode] =3D useState(false);
+  const [searchTerm, setSearchTerm] =3D useState('');
+  const [categoryFilter, setCategoryFilter] =3D useState('all');
+  const [prompt, setPrompt] =3D useState('');
+  const [loading, setLoading] =3D useState(false);
+  const [message, setMessage] =3D useState(null);
+  const [pendingChanges, setPendingChanges] =3D useState([]);
+
+  // Load data from storage
+  useEffect(() =3D&gt; {
+    loadRefData();
+    loadPendingChanges();
+  }, []);
+
+  // Filter data when search or category changes
+  useEffect(() =3D&gt; {
+    filterData();
+  }, [searchTerm, categoryFilter, refData]);
+
+  const loadRefData =3D async () =3D&gt; {
+    try {
+      const result =3D await window.storage.get('ref_data', true);
+      if (result &amp;&amp; result.value) {
+        const data =3D JSON.parse(result.value);
+        setRefData(data);
+      }
+    } catch (error) {
+      console.log('No existing data, starting fresh');
+      setRefData([]);
+    }
+  };
+
+  const loadPendingChanges =3D async () =3D&gt; {
+    try {
+      const result =3D await window.storage.get('pending_changes', false);
+      if (result &amp;&amp; result.value) {
+        setPendingChanges(JSON.parse(result.value));
+      }
+    } catch (error) {
+      setPendingChanges([]);
+    }
+  };
+
+  const saveRefData =3D async (data) =3D&gt; {
+    await window.storage.set('ref_data', JSON.stringify(data), true);
+    setRefData(data);
+  };
+
+  const savePendingChanges =3D async (changes) =3D&gt; {
+    await window.storage.set('pending_changes', JSON.stringify(changes), fa=
+lse);
+    setPendingChanges(changes);
+  };
+
+  const filterData =3D () =3D&gt; {
+    let filtered =3D [...refData];
+
+    if (searchTerm) {
+      const search =3D searchTerm.toLowerCase();
+      filtered =3D filtered.filter(item =3D&gt; {
+        const desc =3D typeof item.desc =3D=3D=3D 'string' ? JSON.parse(ite=
+m.desc) : item.desc;
+        return (
+          item.pK?.toLowerCase().includes(search) ||
+          item.sK?.toLowerCase().includes(search) ||
+          item.primaryCat?.toLowerCase().includes(search) ||
+          desc?.searchkey?.full?.toLowerCase().includes(search)
+        );
+      });
+    }
+
+    if (categoryFilter !=3D=3D 'all') {
+      filtered =3D filtered.filter(item =3D&gt; {
+        const desc =3D typeof item.desc =3D=3D=3D 'string' ? JSON.parse(ite=
+m.desc) : item.desc;
+        return desc?.contentCategory =3D=3D=3D categoryFilter;
+      });
+    }
+
+    setFilteredData(filtered);
+  };
+
+  const getCategories =3D () =3D&gt; {
+    const categories =3D new Set();
+    refData.forEach(item =3D&gt; {
+      const desc =3D typeof item.desc =3D=3D=3D 'string' ? JSON.parse(item.=
+desc) : item.desc;
+      if (desc?.contentCategory) {
+        categories.add(desc.contentCategory);
+      }
+    });
+    return ['all', ...Array.from(categories)];
+  };
+
+  const handleEdit =3D (item) =3D&gt; {
+    setSelectedItem(JSON.parse(JSON.stringify(item)));
+    setEditMode(true);
+  };
+
+  const handleSave =3D () =3D&gt; {
+    const updatedData =3D refData.map(item =3D&gt;=20
+      item.pK =3D=3D=3D selectedItem.pK &amp;&amp; item.sK =3D=3D=3D select=
+edItem.sK ? selectedItem : item
+    );
+   =20
+    const change =3D {
+      type: 'update',
+      item: selectedItem,
+      timestamp: new Date().toISOString(),
+      user: 'current-user'
+    };
+   =20
+    savePendingChanges([...pendingChanges, change]);
+    saveRefData(updatedData);
+    setEditMode(false);
+    setSelectedItem(null);
+    showMessage('Changes saved! Ready to create PR.', 'success');
+  };
+
+  const handleDelete =3D (item) =3D&gt; {
+    if (confirm(`Delete ${item.sK}?`)) {
+      const updatedData =3D refData.filter(i =3D&gt; !(i.pK =3D=3D=3D item.=
+pK &amp;&amp; i.sK =3D=3D=3D item.sK));
+     =20
+      const change =3D {
+        type: 'delete',
+        item: item,
+        timestamp: new Date().toISOString(),
+        user: 'current-user'
+      };
+     =20
+      savePendingChanges([...pendingChanges, change]);
+      saveRefData(updatedData);
+      showMessage('Item deleted! Ready to create PR.', 'success');
+    }
+  };
+
+  const handleAdd =3D () =3D&gt; {
+    const newItem =3D {
+      pK: 'questions#new_category',
+      sK: 'new-item',
+      eventType: 'trivia#new',
+      status: 'active',
+      primaryCat: 'new category',
+      subCategory: 'new',
+      path: '/data/questions/new',
+      desc: {
+        searchkey: {
+          primary: 'new item',
+          secondary: 'category',
+          full: 'new item category'
+        },
+        countryCode: 'GBL',
+        defaultLang: 'eng',
+        otherLangs: [],
+        contentCategory: 'trivia'
+      },
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+   =20
+    setSelectedItem(newItem);
+    setEditMode(true);
+  };
+
+  const handleGenerateWithAI =3D async () =3D&gt; {
+    if (!prompt.trim()) {
+      showMessage('Please enter a prompt', 'error');
+      return;
+    }
+
+    setLoading(true);
+    try {
+      const response =3D await fetch(API_BASE, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          model: 'claude-sonnet-4-20250514',
+          max_tokens: 4000,
+          messages: [{
+            role: 'user',
+            content: `Generate reference data entries as JSON array.=20
+
+Prompt: ${prompt}
+
+Return ONLY a JSON array with this structure:
+[{
+  "pK": "questions#category_COUNTRY",
+  "sK": "type=3Dvalue",
+  "eventType": "category#subcategory",
+  "status": "active",
+  "primaryCat": "category name",
+  "subCategory": "type",
+  "path": "/data/questions/...",
+  "desc": {
+    "searchkey": {
+      "primary": "item terms",
+      "secondary": "context terms",
+      "full": "all terms"
+    },
+    "countryCode": "IND/GBL/etc",
+    "defaultLang": "eng",
+    "otherLangs": [],
+    "contentCategory": "trivia/academic/exam/cert"
+  },
+  "createdAt": "2025-01-20T10:00:00.000Z",
+  "updatedAt": "2025-01-20T10:00:00.000Z"
+}]
+
+Generate 3-5 items based on the prompt.`
+          }]
+        })
+      });
+
+      const data =3D await response.json();
+      const content =3D data.content[0].text;
+     =20
+      const jsonMatch =3D content.match(/\[[\s\S]*\]/);
+      if (jsonMatch) {
+        const generated =3D JSON.parse(jsonMatch[0]);
+        const updatedData =3D [...refData, ...generated];
+       =20
+        const change =3D {
+          type: 'ai_generate',
+          items: generated,
+          prompt: prompt,
+          timestamp: new Date().toISOString(),
+          user: 'current-user'
+        };
+       =20
+        savePendingChanges([...pendingChanges, change]);
+        saveRefData(updatedData);
+        setPrompt('');
+        showMessage(`Generated ${generated.length} items!`, 'success');
+        setActiveTab('browse');
+      }
+    } catch (error) {
+      showMessage('Generation failed: ' + error.message, 'error');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleCreatePR =3D () =3D&gt; {
+    if (pendingChanges.length =3D=3D=3D 0) {
+      showMessage('No pending changes to submit', 'error');
+      return;
+    }
+
+    // In real implementation, this would call GitHub API
+    const prSummary =3D {
+      title: `RefData Update - ${pendingChanges.length} changes`,
+      changes: pendingChanges,
+      timestamp: new Date().toISOString()
+    };
+
+    showMessage('PR would be created with: ' + JSON.stringify(prSummary, nu=
+ll, 2), 'success');
+  };
+
+  const showMessage =3D (text, type) =3D&gt; {
+    setMessage({ text, type });
+    setTimeout(() =3D&gt; setMessage(null), 5000);
+  };
+
+  const renderBrowseTab =3D () =3D&gt; (
+    &lt;div className=3D"space-y-4"&gt;
+      &lt;div className=3D"flex gap-4 items-center bg-white p-4 rounded-lg =
+shadow"&gt;
+        &lt;div className=3D"flex-1 relative"&gt;
+          &lt;Search className=3D"absolute left-3 top-3 w-5 h-5 text-gray-4=
+00" /&gt;
+          &lt;input
+            type=3D"text"
+            placeholder=3D"Search by PK, SK, category, or keywords..."
+            value=3D{searchTerm}
+            onChange=3D{(e) =3D&gt; setSearchTerm(e.target.value)}
+            className=3D"w-full pl-10 pr-4 py-2 border rounded-lg"
+          /&gt;
+        &lt;/div&gt;
+        &lt;select
+          value=3D{categoryFilter}
+          onChange=3D{(e) =3D&gt; setCategoryFilter(e.target.value)}
+          className=3D"px-4 py-2 border rounded-lg"
+        &gt;
+          {getCategories().map(cat =3D&gt; (
+            &lt;option key=3D{cat} value=3D{cat}&gt;
+              {cat =3D=3D=3D 'all' ? 'All Categories' : cat}
+            &lt;/option&gt;
+          ))}
+        &lt;/select&gt;
+        &lt;button
+          onClick=3D{handleAdd}
+          className=3D"flex items-center gap-2 px-4 py-2 bg-green-500 text-=
+white rounded-lg hover:bg-green-600"
+        &gt;
+          &lt;Plus className=3D"w-4 h-4" /&gt; Add New
+        &lt;/button&gt;
+      &lt;/div&gt;
+
+      &lt;div className=3D"bg-white rounded-lg shadow overflow-hidden"&gt;
+        &lt;div className=3D"overflow-x-auto"&gt;
+          &lt;table className=3D"w-full"&gt;
+            &lt;thead className=3D"bg-gray-50"&gt;
+              &lt;tr&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;Category&lt;/th&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;PK&lt;/th&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;SK&lt;/th&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;Primary Cat&lt;/th&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;Country&lt;/th&gt;
+                &lt;th className=3D"px-4 py-3 text-left text-xs font-medium=
+ text-gray-500 uppercase"&gt;Actions&lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody className=3D"divide-y divide-gray-200"&gt;
+              {filteredData.length =3D=3D=3D 0 ? (
+                &lt;tr&gt;
+                  &lt;td colSpan=3D"6" className=3D"px-4 py-8 text-center t=
+ext-gray-500"&gt;
+                    No data found. Generate some data using AI or add manua=
+lly.
+                  &lt;/td&gt;
+                &lt;/tr&gt;
+              ) : (
+                filteredData.map((item, idx) =3D&gt; {
+                  const desc =3D typeof item.desc =3D=3D=3D 'string' ? JSON=
+.parse(item.desc) : item.desc;
+                  return (
+                    &lt;tr key=3D{idx} className=3D"hover:bg-gray-50"&gt;
+                      &lt;td className=3D"px-4 py-3"&gt;
+                        &lt;span className=3D"px-2 py-1 text-xs rounded-ful=
+l bg-blue-100 text-blue-800"&gt;
+                          {desc?.contentCategory || 'unknown'}
+                        &lt;/span&gt;
+                      &lt;/td&gt;
+                      &lt;td className=3D"px-4 py-3 text-sm font-mono"&gt;{=
+item.pK}&lt;/td&gt;
+                      &lt;td className=3D"px-4 py-3 text-sm font-mono"&gt;{=
+item.sK}&lt;/td&gt;
+                      &lt;td className=3D"px-4 py-3 text-sm"&gt;{item.prima=
+ryCat}&lt;/td&gt;
+                      &lt;td className=3D"px-4 py-3 text-sm"&gt;
+                        &lt;span className=3D"px-2 py-1 text-xs rounded bg-=
+gray-100"&gt;
+                          {desc?.countryCode || 'N/A'}
+                        &lt;/span&gt;
+                      &lt;/td&gt;
+                      &lt;td className=3D"px-4 py-3"&gt;
+                        &lt;div className=3D"flex gap-2"&gt;
+                          &lt;button
+                            onClick=3D{() =3D&gt; handleEdit(item)}
+                            className=3D"p-1 text-blue-600 hover:bg-blue-50=
+ rounded"
+                            title=3D"Edit"
+                          &gt;
+                            &lt;Edit className=3D"w-4 h-4" /&gt;
+                          &lt;/button&gt;
+                          &lt;button
+                            onClick=3D{() =3D&gt; handleDelete(item)}
+                            className=3D"p-1 text-red-600 hover:bg-red-50 r=
+ounded"
+                            title=3D"Delete"
+                          &gt;
+                            &lt;Trash2 className=3D"w-4 h-4" /&gt;
+                          &lt;/button&gt;
+                        &lt;/div&gt;
+                      &lt;/td&gt;
+                    &lt;/tr&gt;
+                  );
+                })
+              )}
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      {editMode &amp;&amp; selectedItem &amp;&amp; (
+        &lt;div className=3D"fixed inset-0 bg-black bg-opacity-50 flex item=
+s-center justify-center p-4 z-50"&gt;
+          &lt;div className=3D"bg-white rounded-lg max-w-4xl w-full max-h-[=
+90vh] overflow-y-auto p-6"&gt;
+            &lt;h3 className=3D"text-xl font-bold mb-4"&gt;Edit Reference D=
+ata&lt;/h3&gt;
+           =20
+            &lt;div className=3D"space-y-4"&gt;
+              &lt;div className=3D"grid grid-cols-2 gap-4"&gt;
+                &lt;div&gt;
+                  &lt;label className=3D"block text-sm font-medium mb-1"&gt=
+;PK&lt;/label&gt;
+                  &lt;input
+                    type=3D"text"
+                    value=3D{selectedItem.pK}
+                    onChange=3D{(e) =3D&gt; setSelectedItem({...selectedIte=
+m, pK: e.target.value})}
+                    className=3D"w-full px-3 py-2 border rounded"
+                  /&gt;
+                &lt;/div&gt;
+                &lt;div&gt;
+                  &lt;label className=3D"block text-sm font-medium mb-1"&gt=
+;SK&lt;/label&gt;
+                  &lt;input
+                    type=3D"text"
+                    value=3D{selectedItem.sK}
+                    onChange=3D{(e) =3D&gt; setSelectedItem({...selectedIte=
+m, sK: e.target.value})}
+                    className=3D"w-full px-3 py-2 border rounded"
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;div&gt;
+                &lt;label className=3D"block text-sm font-medium mb-1"&gt;P=
+rimary Category&lt;/label&gt;
+                &lt;input
+                  type=3D"text"
+                  value=3D{selectedItem.primaryCat}
+                  onChange=3D{(e) =3D&gt; setSelectedItem({...selectedItem,=
+ primaryCat: e.target.value})}
+                  className=3D"w-full px-3 py-2 border rounded"
+                /&gt;
+              &lt;/div&gt;
+
+              &lt;div&gt;
+                &lt;label className=3D"block text-sm font-medium mb-1"&gt;D=
+escription (JSON)&lt;/label&gt;
+                &lt;textarea
+                  value=3D{JSON.stringify(selectedItem.desc, null, 2)}
+                  onChange=3D{(e) =3D&gt; {
+                    try {
+                      setSelectedItem({...selectedItem, desc: JSON.parse(e.=
+target.value)});
+                    } catch (err) {}
+                  }}
+                  rows=3D{10}
+                  className=3D"w-full px-3 py-2 border rounded font-mono te=
+xt-sm"
+                /&gt;
+              &lt;/div&gt;
+
+              &lt;div className=3D"flex gap-2 justify-end"&gt;
+                &lt;button
+                  onClick=3D{() =3D&gt; {
+                    setEditMode(false);
+                    setSelectedItem(null);
+                  }}
+                  className=3D"px-4 py-2 border rounded hover:bg-gray-50"
+                &gt;
+                  Cancel
+                &lt;/button&gt;
+                &lt;button
+                  onClick=3D{handleSave}
+                  className=3D"flex items-center gap-2 px-4 py-2 bg-blue-50=
+0 text-white rounded hover:bg-blue-600"
+                &gt;
+                  &lt;Save className=3D"w-4 h-4" /&gt; Save Changes
+                &lt;/button&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      )}
+    &lt;/div&gt;
+  );
+
+  const renderAITab =3D () =3D&gt; (
+    &lt;div className=3D"max-w-4xl mx-auto space-y-6"&gt;
+      &lt;div className=3D"bg-white rounded-lg shadow p-6"&gt;
+        &lt;h3 className=3D"text-lg font-bold mb-4 flex items-center gap-2"=
+&gt;
+          &lt;Zap className=3D"w-5 h-5 text-yellow-500" /&gt;
+          AI-Powered Data Generation
+        &lt;/h3&gt;
+       =20
+        &lt;p className=3D"text-gray-600 mb-4"&gt;
+          Describe what data you need in natural language, and AI will gene=
+rate properly formatted reference data.
+        &lt;/p&gt;
+
+        &lt;div className=3D"space-y-4"&gt;
+          &lt;div&gt;
+            &lt;label className=3D"block text-sm font-medium mb-2"&gt;Promp=
+t&lt;/label&gt;
+            &lt;textarea
+              value=3D{prompt}
+              onChange=3D{(e) =3D&gt; setPrompt(e.target.value)}
+              placeholder=3D"Example: Generate reference data for top 5 Tam=
+il actors in Tamil Nadu"
+              rows=3D{4}
+              className=3D"w-full px-3 py-2 border rounded-lg"
+              disabled=3D{loading}
+            /&gt;
+          &lt;/div&gt;
+
+          &lt;button
+            onClick=3D{handleGenerateWithAI}
+            disabled=3D{loading || !prompt.trim()}
+            className=3D"flex items-center gap-2 px-6 py-3 bg-gradient-to-r=
+ from-purple-500 to-blue-500 text-white rounded-lg hover:from-purple-600 ho=
+ver:to-blue-600 disabled:opacity-50 disabled:cursor-not-allowed"
+          &gt;
+            {loading ? (
+              &lt;&gt;
+                &lt;Clock className=3D"w-5 h-5 animate-spin" /&gt;
+                Generating...
+              &lt;/&gt;
+            ) : (
+              &lt;&gt;
+                &lt;Zap className=3D"w-5 h-5" /&gt;
+                Generate with AI
+              &lt;/&gt;
+            )}
+          &lt;/button&gt;
+        &lt;/div&gt;
+
+        &lt;div className=3D"mt-6 p-4 bg-blue-50 rounded-lg"&gt;
+          &lt;h4 className=3D"font-medium text-sm mb-2"&gt;Example Prompts:=
+&lt;/h4&gt;
+          &lt;ul className=3D"text-sm text-gray-700 space-y-1"&gt;
+            &lt;li&gt;=E2=80=A2 "Add top 5 Indian Hindi actors from Bollywo=
+od"&lt;/li&gt;
+            &lt;li&gt;=E2=80=A2 "Create CBSE Year 8 Mathematics reference d=
+ata in English"&lt;/li&gt;
+            &lt;li&gt;=E2=80=A2 "Generate NEET Physics exam topics for Indi=
+a"&lt;/li&gt;
+            &lt;li&gt;=E2=80=A2 "Add 3 Telugu actors from Andhra Pradesh"&l=
+t;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+
+  const renderChangesTab =3D () =3D&gt; (
+    &lt;div className=3D"max-w-4xl mx-auto space-y-6"&gt;
+      &lt;div className=3D"bg-white rounded-lg shadow p-6"&gt;
+        &lt;div className=3D"flex items-center justify-between mb-4"&gt;
+          &lt;h3 className=3D"text-lg font-bold flex items-center gap-2"&gt=
+;
+            &lt;GitBranch className=3D"w-5 h-5" /&gt;
+            Pending Changes ({pendingChanges.length})
+          &lt;/h3&gt;
+          &lt;button
+            onClick=3D{handleCreatePR}
+            disabled=3D{pendingChanges.length =3D=3D=3D 0}
+            className=3D"flex items-center gap-2 px-4 py-2 bg-green-500 tex=
+t-white rounded-lg hover:bg-green-600 disabled:opacity-50 disabled:cursor-n=
+ot-allowed"
+          &gt;
+            &lt;Send className=3D"w-4 h-4" /&gt;
+            Create Pull Request
+          &lt;/button&gt;
+        &lt;/div&gt;
+
+        {pendingChanges.length =3D=3D=3D 0 ? (
+          &lt;div className=3D"text-center py-12 text-gray-500"&gt;
+            &lt;GitBranch className=3D"w-16 h-16 mx-auto mb-4 opacity-20" /=
+&gt;
+            &lt;p&gt;No pending changes&lt;/p&gt;
+            &lt;p className=3D"text-sm"&gt;Make changes to see them here&lt=
+;/p&gt;
+          &lt;/div&gt;
+        ) : (
+          &lt;div className=3D"space-y-3"&gt;
+            {pendingChanges.map((change, idx) =3D&gt; (
+              &lt;div key=3D{idx} className=3D"border rounded-lg p-4"&gt;
+                &lt;div className=3D"flex items-start justify-between"&gt;
+                  &lt;div className=3D"flex-1"&gt;
+                    &lt;div className=3D"flex items-center gap-2 mb-2"&gt;
+                      &lt;span className=3D{`px-2 py-1 text-xs rounded ${
+                        change.type =3D=3D=3D 'update' ? 'bg-blue-100 text-=
+blue-800' :
+                        change.type =3D=3D=3D 'delete' ? 'bg-red-100 text-r=
+ed-800' :
+                        'bg-green-100 text-green-800'
+                      }`}&gt;
+                        {change.type}
+                      &lt;/span&gt;
+                      &lt;span className=3D"text-xs text-gray-500"&gt;
+                        {new Date(change.timestamp).toLocaleString()}
+                      &lt;/span&gt;
+                    &lt;/div&gt;
+                   =20
+                    {change.type =3D=3D=3D 'ai_generate' ? (
+                      &lt;div&gt;
+                        &lt;p className=3D"text-sm font-medium"&gt;Generate=
+d {change.items.length} items&lt;/p&gt;
+                        &lt;p className=3D"text-xs text-gray-600 mt-1"&gt;P=
+rompt: {change.prompt}&lt;/p&gt;
+                      &lt;/div&gt;
+                    ) : (
+                      &lt;div&gt;
+                        &lt;p className=3D"text-sm font-medium font-mono"&g=
+t;{change.item.pK}&lt;/p&gt;
+                        &lt;p className=3D"text-sm text-gray-600 font-mono"=
+&gt;{change.item.sK}&lt;/p&gt;
+                      &lt;/div&gt;
+                    )}
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            ))}
+          &lt;/div&gt;
+        )}
+
+        &lt;div className=3D"mt-6 p-4 bg-yellow-50 border border-yellow-200=
+ rounded-lg"&gt;
+          &lt;p className=3D"text-sm text-yellow-800"&gt;
+            &lt;strong&gt;Note:&lt;/strong&gt; Changes are saved locally. C=
+lick "Create Pull Request" to submit for review and deployment.
+          &lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+
+  return (
+    &lt;div className=3D"min-h-screen bg-gray-50"&gt;
+      &lt;div className=3D"bg-white shadow"&gt;
+        &lt;div className=3D"max-w-7xl mx-auto px-4 py-4"&gt;
+          &lt;h1 className=3D"text-2xl font-bold text-gray-900 flex items-c=
+enter gap-2"&gt;
+            &lt;Database className=3D"w-8 h-8 text-blue-500" /&gt;
+            RefData Admin Dashboard
+          &lt;/h1&gt;
+          &lt;p className=3D"text-gray-600 text-sm mt-1"&gt;
+            Manage reference data, generate with AI, and deploy to producti=
+on
+          &lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div className=3D"max-w-7xl mx-auto px-4 py-6"&gt;
+        {message &amp;&amp; (
+          &lt;div className=3D{`mb-4 p-4 rounded-lg flex items-center gap-2=
+ ${
+            message.type =3D=3D=3D 'success' ? 'bg-green-50 text-green-800 =
+border border-green-200' :
+            'bg-red-50 text-red-800 border border-red-200'
+          }`}&gt;
+            {message.type =3D=3D=3D 'success' ?=20
+              &lt;CheckCircle className=3D"w-5 h-5" /&gt; :=20
+              &lt;AlertCircle className=3D"w-5 h-5" /&gt;
+            }
+            &lt;span className=3D"text-sm"&gt;{message.text}&lt;/span&gt;
+          &lt;/div&gt;
+        )}
+
+        &lt;div className=3D"bg-white rounded-lg shadow mb-6"&gt;
+          &lt;div className=3D"flex border-b"&gt;
+            &lt;button
+              onClick=3D{() =3D&gt; setActiveTab('browse')}
+              className=3D{`flex items-center gap-2 px-6 py-3 font-medium $=
+{
+                activeTab =3D=3D=3D 'browse'=20
+                  ? 'border-b-2 border-blue-500 text-blue-600'=20
+                  : 'text-gray-600 hover:text-gray-900'
+              }`}
+            &gt;
+              &lt;FileText className=3D"w-4 h-4" /&gt;
+              Browse &amp; Edit
+              &lt;span className=3D"ml-2 px-2 py-0.5 text-xs rounded-full b=
+g-gray-100"&gt;
+                {refData.length}
+              &lt;/span&gt;
+            &lt;/button&gt;
+            &lt;button
+              onClick=3D{() =3D&gt; setActiveTab('ai')}
+              className=3D{`flex items-center gap-2 px-6 py-3 font-medium $=
+{
+                activeTab =3D=3D=3D 'ai'=20
+                  ? 'border-b-2 border-blue-500 text-blue-600'=20
+                  : 'text-gray-600 hover:text-gray-900'
+              }`}
+            &gt;
+              &lt;Zap className=3D"w-4 h-4" /&gt;
+              AI Generate
+            &lt;/button&gt;
+            &lt;button
+              onClick=3D{() =3D&gt; setActiveTab('changes')}
+              className=3D{`flex items-center gap-2 px-6 py-3 font-medium $=
+{
+                activeTab =3D=3D=3D 'changes'=20
+                  ? 'border-b-2 border-blue-500 text-blue-600'=20
+                  : 'text-gray-600 hover:text-gray-900'
+              }`}
+            &gt;
+              &lt;GitBranch className=3D"w-4 h-4" /&gt;
+              Pending Changes
+              {pendingChanges.length &gt; 0 &amp;&amp; (
+                &lt;span className=3D"ml-2 px-2 py-0.5 text-xs rounded-full=
+ bg-red-100 text-red-800"&gt;
+                  {pendingChanges.length}
+                &lt;/span&gt;
+              )}
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div className=3D"pb-8"&gt;
+          {activeTab =3D=3D=3D 'browse' &amp;&amp; renderBrowseTab()}
+          {activeTab =3D=3D=3D 'ai' &amp;&amp; renderAITab()}
+          {activeTab =3D=3D=3D 'changes' &amp;&amp; renderChangesTab()}
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+};
+
+export default RefDataAdminDashboard;</pre>
+</div>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_92_286325357.1763724293447--

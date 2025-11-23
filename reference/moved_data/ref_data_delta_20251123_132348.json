@@ -1,0 +1,90 @@
+[
+  {
+    "pK": "questions#movies_TN-IND",
+    "sK": "actor=Joseph Vijay",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies tamil-nadu",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_TN-IND/actor=Joseph Vijay",
+    "desc": {
+      "searchkey": {
+        "primary": "joseph vijay actor movies",
+        "secondary": "tamil-nadu tn-ind trivia quiz",
+        "full": "joseph vijay actor movies tamil-nadu tn-ind trivia quiz"
+      },
+      "countryCode": "TN-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-10-27T01:59:04.000Z",
+    "updatedAt": "2025-10-27T01:59:04.000Z"
+  },
+  {
+    "pK": "questions#movies_TN-IND",
+    "sK": "actor=Rajinikanth",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies tamil-nadu",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_TN-IND/actor=Rajinikanth",
+    "desc": {
+      "searchkey": {
+        "primary": "rajinikanth actor movies",
+        "secondary": "tamil-nadu tn-ind trivia quiz",
+        "full": "rajinikanth actor movies tamil-nadu tn-ind trivia quiz"
+      },
+      "countryCode": "TN-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-10-27T01:59:04.000Z",
+    "updatedAt": "2025-10-27T01:59:04.000Z"
+  },
+  {
+    "pK": "questions#movies_KA-IND",
+    "sK": "actor=Yash",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies karnataka",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_KA-IND/actor=Yash",
+    "desc": {
+      "searchkey": {
+        "primary": "yash actor movies",
+        "secondary": "karnataka ka-ind trivia quiz",
+        "full": "yash actor movies karnataka ka-ind trivia quiz"
+      },
+      "countryCode": "KA-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-10-27T02:21:22.000Z",
+    "updatedAt": "2025-10-27T02:21:22.000Z"
+  },
+  {
+    "pK": "questions#movies_KA-IND",
+    "sK": "actor=Sudeep",
+    "eventType": "trivia#movies",
+    "status": "active",
+    "primaryCat": "movies karnataka",
+    "subCategory": "actor",
+    "path": "/data/questions/questions#movies_KA-IND/actor=Sudeep",
+    "desc": {
+      "searchkey": {
+        "primary": "sudeep actor movies",
+        "secondary": "karnataka ka-ind trivia quiz",
+        "full": "sudeep actor movies karnataka ka-ind trivia quiz"
+      },
+      "countryCode": "KA-IND",
+      "defaultLang": "eng",
+      "otherLangs": [],
+      "contentCategory": "trivia"
+    },
+    "createdAt": "2025-10-27T02:21:22.000Z",
+    "updatedAt": "2025-10-27T02:21:22.000Z"
+  }
+]

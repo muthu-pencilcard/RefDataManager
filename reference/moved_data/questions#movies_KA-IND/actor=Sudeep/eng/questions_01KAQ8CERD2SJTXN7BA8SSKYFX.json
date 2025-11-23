@@ -1,0 +1,662 @@
+[
+  {
+    "questionid": "01KAQ8CERCY49W063VFQ6EVFT4",
+    "question": "What is Sudeep's popular nickname in the film industry?",
+    "options": [
+      "Kichcha",
+      "Rocky",
+      "Tiger",
+      "Boss"
+    ],
+    "answer": "Kichcha",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep is popularly known as Kichcha Sudeep in the film industry.",
+    "hint": "This nickname comes from a character he played in Huchcha.",
+    "tags": [
+      "nickname",
+      "identity"
+    ],
+    "related_info": "The name Kichcha became his moniker after the film Huchcha."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF0",
+    "question": "In which language does Sudeep primarily act?",
+    "options": [
+      "Kannada",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "answer": "Kannada",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep mainly works in Kannada cinema.",
+    "hint": "This is the main language of Karnataka.",
+    "tags": [
+      "language",
+      "cinema"
+    ],
+    "related_info": "He has also acted in Hindi, Telugu, and Tamil films."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF1",
+    "question": "Which film gave Sudeep his breakthrough as a lead actor?",
+    "options": [
+      "Sparsha",
+      "Thayavva",
+      "Prathyartha",
+      "Nandhi"
+    ],
+    "answer": "Sparsha",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sparsha (2000) was Sudeep's breakthrough as a lead actor.",
+    "hint": "This film was directed by Sunil Kumar Desai.",
+    "tags": [
+      "career",
+      "breakthrough"
+    ],
+    "related_info": "Before Sparsha, he played supporting roles."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF2",
+    "question": "Which movie's character name became Sudeep's popular nickname?",
+    "options": [
+      "Huchcha",
+      "Nandhi",
+      "Kiccha",
+      "Swathi Muthu"
+    ],
+    "answer": "Huchcha",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "The character 'Kichcha' in Huchcha became his nickname.",
+    "hint": "This film was a turning point in his career.",
+    "tags": [
+      "nickname",
+      "film"
+    ],
+    "related_info": "Huchcha was released in 2001."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF3",
+    "question": "For how many consecutive years did Sudeep win the Filmfare Award for Best Actor - Kannada?",
+    "options": [
+      "Three",
+      "Two",
+      "Four",
+      "Five"
+    ],
+    "answer": "Three",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the award for three consecutive years for Huchcha, Nandhi, and Swathi Muthu.",
+    "hint": "The streak started in 2001.",
+    "tags": [
+      "awards",
+      "Filmfare"
+    ],
+    "related_info": "The films were released in 2001, 2002, and 2003."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF4",
+    "question": "Which Bollywood film marked Sudeep's debut in Hindi cinema?",
+    "options": [
+      "Phoonk",
+      "Dabangg 3",
+      "Rakta Charitra",
+      "Rann"
+    ],
+    "answer": "Phoonk",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Phoonk was Sudeep's first Bollywood film.",
+    "hint": "This is a horror film directed by Ram Gopal Varma.",
+    "tags": [
+      "Bollywood",
+      "debut"
+    ],
+    "related_info": "Phoonk was released in 2008."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF5",
+    "question": "Which reality TV show has Sudeep hosted since 2013?",
+    "options": [
+      "Bigg Boss Kannada",
+      "Indian Idol",
+      "Dance Karnataka Dance",
+      "Sa Re Ga Ma Pa"
+    ],
+    "answer": "Bigg Boss Kannada",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep has been the host of Bigg Boss Kannada since 2013.",
+    "hint": "This show is the Kannada version of a popular reality series.",
+    "tags": [
+      "television",
+      "host"
+    ],
+    "related_info": "He has hosted over 12 seasons."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF6",
+    "question": "Which film did Sudeep direct and also star in?",
+    "options": [
+      "Maanikya",
+      "Huchcha",
+      "Eega",
+      "Ranna"
+    ],
+    "answer": "Maanikya",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep directed and acted in Maanikya.",
+    "hint": "This film is a remake of the Telugu movie Mirchi.",
+    "tags": [
+      "director",
+      "actor"
+    ],
+    "related_info": "Maanikya was a huge hit in 2014."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF7",
+    "question": "In which film did Sudeep play a negative role in a Telugu-Tamil bilingual?",
+    "options": [
+      "Eega",
+      "Rakta Charitra",
+      "Dabangg 3",
+      "Phoonk"
+    ],
+    "answer": "Eega",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played the villain in Eega, a Telugu-Tamil bilingual film.",
+    "hint": "This film was directed by S. S. Rajamouli.",
+    "tags": [
+      "villain",
+      "bilingual"
+    ],
+    "related_info": "Eega was dubbed in Hindi as Makkhi."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF8",
+    "question": "Which Kannada film did Sudeep star in that is a remake of the Tamil film Autograph?",
+    "options": [
+      "My Autograph",
+      "Swathi Muthu",
+      "Kiccha",
+      "Nandhi"
+    ],
+    "answer": "My Autograph",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "My Autograph is the Kannada remake of the Tamil film Autograph.",
+    "hint": "Sudeep also directed this film.",
+    "tags": [
+      "remake",
+      "director"
+    ],
+    "related_info": "The film was released in 2006."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYF9",
+    "question": "Which film featured Sudeep in a cameo as a Persian arms trader?",
+    "options": [
+      "Baahubali: The Beginning",
+      "Ranna",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Baahubali: The Beginning",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He played a cameo as a Persian arms trader in Baahubali: The Beginning.",
+    "hint": "This film was directed by S. S. Rajamouli.",
+    "tags": [
+      "cameo",
+      "Baahubali"
+    ],
+    "related_info": "Baahubali: The Beginning was a huge box office success."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFA",
+    "question": "Which 2019 Hindi film featured Sudeep as the main antagonist?",
+    "options": [
+      "Dabangg 3",
+      "Phoonk",
+      "Rann",
+      "Rakta Charitra"
+    ],
+    "answer": "Dabangg 3",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep played the villain opposite Salman Khan in Dabangg 3.",
+    "hint": "This is the third film in a popular Bollywood franchise.",
+    "tags": [
+      "Bollywood",
+      "villain"
+    ],
+    "related_info": "He played the archenemy of Chulbul Pandey."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFB",
+    "question": "Which film did Sudeep star in that is a remake of the Telugu film Attarintiki Daredi?",
+    "options": [
+      "Ranna",
+      "Maanikya",
+      "Hebbuli",
+      "Kotigobba 2"
+    ],
+    "answer": "Ranna",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Ranna is the Kannada remake of Attarintiki Daredi.",
+    "hint": "This film was released in 2015.",
+    "tags": [
+      "remake",
+      "film"
+    ],
+    "related_info": "Ranna was a blockbuster hit."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFC",
+    "question": "Which film did Sudeep win the SIIMA award for Best Actor in a Negative Role - Telugu?",
+    "options": [
+      "Eega",
+      "Rakta Charitra",
+      "Phoonk",
+      "Rann"
+    ],
+    "answer": "Eega",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the SIIMA award for his role as the villain in Eega.",
+    "hint": "This film features a housefly as a key character.",
+    "tags": [
+      "awards",
+      "villain"
+    ],
+    "related_info": "Eega was released in 2012."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFD",
+    "question": "Which film marked Sudeep's first appearance as a lead in Kannada cinema?",
+    "options": [
+      "Sparsha",
+      "Prathyartha",
+      "Thayavva",
+      "Nandhi"
+    ],
+    "answer": "Sparsha",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sparsha was his first lead role in Kannada cinema.",
+    "hint": "He previously played supporting roles.",
+    "tags": [
+      "lead role",
+      "Kannada"
+    ],
+    "related_info": "Directed by Sunil Kumar Desai."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFE",
+    "question": "Which film did Sudeep act in that was a remake of the Telugu film Mirchi?",
+    "options": [
+      "Maanikya",
+      "Ranna",
+      "Hebbuli",
+      "Kotigobba 2"
+    ],
+    "answer": "Maanikya",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Maanikya is a Kannada remake of Mirchi.",
+    "hint": "Sudeep also directed this film.",
+    "tags": [
+      "remake",
+      "director"
+    ],
+    "related_info": "Released in 2014."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFF",
+    "question": "Which of these films did Sudeep NOT act in?",
+    "options": [
+      "Baahubali 2: The Conclusion",
+      "Eega",
+      "Dabangg 3",
+      "Ranna"
+    ],
+    "answer": "Baahubali 2: The Conclusion",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep had a cameo in Baahubali: The Beginning, not in Baahubali 2.",
+    "hint": "He appeared only in the first Baahubali film.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": "He played a Persian arms trader in Baahubali: The Beginning."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFG",
+    "question": "Which Kannada film did Sudeep star in that is based on the story of an autistic man?",
+    "options": [
+      "Swathi Muthu",
+      "Nandhi",
+      "Kiccha",
+      "My Autograph"
+    ],
+    "answer": "Swathi Muthu",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Swathi Muthu is about an autistic man, played by Sudeep.",
+    "hint": "This film won him a Filmfare award.",
+    "tags": [
+      "roles",
+      "awards"
+    ],
+    "related_info": "Released in 2003."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFH",
+    "question": "Which film did Sudeep star in alongside Upendra in a supporting role?",
+    "options": [
+      "Kabzaa",
+      "Kotigobba 2",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Kabzaa",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Sudeep played a supporting role in Kabzaa starring Upendra.",
+    "hint": "This film was released after 2020.",
+    "tags": [
+      "supporting role",
+      "film"
+    ],
+    "related_info": "Kabzaa is a recent Kannada film."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFJ",
+    "question": "Which film did Sudeep star in that is a sports drama about wrestling?",
+    "options": [
+      "Pailwaan",
+      "Ranna",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Pailwaan",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Pailwaan is a sports drama where Sudeep plays a wrestler.",
+    "hint": "The title refers to a wrestler.",
+    "tags": [
+      "sports",
+      "drama"
+    ],
+    "related_info": "Released in 2019."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFK",
+    "question": "Which film did Sudeep star in that is a sequel to Kotigobba?",
+    "options": [
+      "Kotigobba 2",
+      "Ranna",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Kotigobba 2",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kotigobba 2 is the sequel to Kotigobba.",
+    "hint": "The title includes the number 2.",
+    "tags": [
+      "sequel",
+      "film"
+    ],
+    "related_info": "Released in 2016."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFM",
+    "question": "Which film did Sudeep star in that was directed by S. S. Rajamouli?",
+    "options": [
+      "Eega",
+      "Ranna",
+      "Pailwaan",
+      "Hebbuli"
+    ],
+    "answer": "Eega",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Eega was directed by S. S. Rajamouli and featured Sudeep as the villain.",
+    "hint": "This film is about a man reincarnated as a housefly.",
+    "tags": [
+      "director",
+      "villain"
+    ],
+    "related_info": "Eega was a Telugu-Tamil bilingual."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFN",
+    "question": "Which film did Sudeep star in that is a remake of the Telugu film Swathi Muthyam?",
+    "options": [
+      "Swathi Muthu",
+      "My Autograph",
+      "Nandhi",
+      "Kiccha"
+    ],
+    "answer": "Swathi Muthu",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Swathi Muthu is the Kannada remake of Swathi Muthyam.",
+    "hint": "This film won him a Filmfare award.",
+    "tags": [
+      "remake",
+      "awards"
+    ],
+    "related_info": "Released in 2003."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFP",
+    "question": "Which film did Sudeep star in that was released in 2022?",
+    "options": [
+      "Vikrant Rona",
+      "Hebbuli",
+      "Ranna",
+      "Kotigobba 2"
+    ],
+    "answer": "Vikrant Rona",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Vikrant Rona was released in 2022 with Sudeep in the lead role.",
+    "hint": "This film features a fantasy adventure theme.",
+    "tags": [
+      "recent",
+      "film"
+    ],
+    "related_info": "Directed by Anup Bhandari."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFQ",
+    "question": "Which film did Sudeep star in that is a remake of the Telugu film Attarintiki Daredi?",
+    "options": [
+      "Ranna",
+      "Maanikya",
+      "Hebbuli",
+      "Kotigobba 2"
+    ],
+    "answer": "Ranna",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Ranna is the Kannada remake of Attarintiki Daredi.",
+    "hint": "This film was a blockbuster in 2015.",
+    "tags": [
+      "remake",
+      "film"
+    ],
+    "related_info": "Sudeep played the lead role."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFR",
+    "question": "Which film did Sudeep star in that is a bilingual in Telugu and Hindi?",
+    "options": [
+      "Rakta Charitra",
+      "Eega",
+      "Dabangg 3",
+      "Phoonk"
+    ],
+    "answer": "Rakta Charitra",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rakta Charitra was made in both Telugu and Hindi.",
+    "hint": "This film was directed by Ram Gopal Varma.",
+    "tags": [
+      "bilingual",
+      "film"
+    ],
+    "related_info": "Sudeep played a key role."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFS",
+    "question": "Which film did Sudeep star in that is a remake of the Tamil film Autograph?",
+    "options": [
+      "My Autograph",
+      "Swathi Muthu",
+      "Kiccha",
+      "Nandhi"
+    ],
+    "answer": "My Autograph",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "My Autograph is the Kannada remake of the Tamil film Autograph.",
+    "hint": "Sudeep also directed this film.",
+    "tags": [
+      "remake",
+      "director"
+    ],
+    "related_info": "Released in 2006."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFT",
+    "question": "Which film did Sudeep star in that is a remake of the Telugu film Mirchi?",
+    "options": [
+      "Maanikya",
+      "Ranna",
+      "Hebbuli",
+      "Kotigobba 2"
+    ],
+    "answer": "Maanikya",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Maanikya is a Kannada remake of Mirchi.",
+    "hint": "Sudeep also directed this film.",
+    "tags": [
+      "remake",
+      "director"
+    ],
+    "related_info": "Released in 2014."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFV",
+    "question": "Which film did Sudeep star in that is a sports drama about wrestling?",
+    "options": [
+      "Pailwaan",
+      "Ranna",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Pailwaan",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Pailwaan is a sports drama where Sudeep plays a wrestler.",
+    "hint": "The title refers to a wrestler.",
+    "tags": [
+      "sports",
+      "drama"
+    ],
+    "related_info": "Released in 2019."
+  },
+  {
+    "questionid": "01KAQ8CERD2SJTXN7BA8SSKYFW",
+    "question": "Which film did Sudeep star in that is a sequel to Kotigobba?",
+    "options": [
+      "Kotigobba 2",
+      "Ranna",
+      "Hebbuli",
+      "The Villain"
+    ],
+    "answer": "Kotigobba 2",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kotigobba 2 is the sequel to Kotigobba.",
+    "hint": "The title includes the number 2.",
+    "tags": [
+      "sequel",
+      "film"
+    ],
+    "related_info": "Released in 2016."
+  }
+]

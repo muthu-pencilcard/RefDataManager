@@ -1,0 +1,684 @@
+[
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQB7",
+    "question": "What is the real name of the actor known as Yash in Kannada cinema?",
+    "options": [
+      "Naveen Kumar Gowda",
+      "Yash Dasgupta",
+      "Radhika Pandit",
+      "Prashanth Neel"
+    ],
+    "answer": "Naveen Kumar Gowda",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash's birth name is Naveen Kumar Gowda.",
+    "hint": "He changed his name for the film industry.",
+    "tags": [
+      "biography",
+      "personal life"
+    ],
+    "related_info": "Yash is a stage name adopted for his acting career."
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQB8",
+    "question": "Which film gave Yash his breakthrough as an actor?",
+    "options": [
+      "Moggina Manasu",
+      "Rocky",
+      "Googly",
+      "KGF: Chapter 1"
+    ],
+    "answer": "Moggina Manasu",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash received the Filmfare Award for Best Supporting Actor for Moggina Manasu.",
+    "hint": "This film was released in 2008.",
+    "tags": [
+      "career",
+      "awards"
+    ],
+    "related_info": "Moggina Manasu was a romantic drama."
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQB9",
+    "question": "In which year was Yash born?",
+    "options": [
+      "1986",
+      "1985",
+      "1988",
+      "1990"
+    ],
+    "answer": "1986",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash was born on 8th January 1986.",
+    "hint": "He is in his late 30s as of 2025.",
+    "tags": [
+      "biography",
+      "personal life"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBA",
+    "question": "Which movie marked Yash's debut as a lead actor?",
+    "options": [
+      "Rocky",
+      "Googly",
+      "Jambada Hudugi",
+      "Rajadhani"
+    ],
+    "answer": "Rocky",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rocky was Yash's first film in a leading role.",
+    "hint": "This film was released in 2008.",
+    "tags": [
+      "career",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBB",
+    "question": "Yash achieved pan-India fame with which film franchise?",
+    "options": [
+      "KGF",
+      "Googly",
+      "Gajakesari",
+      "Masterpiece"
+    ],
+    "answer": "KGF",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "The KGF series made Yash a household name across India.",
+    "hint": "This franchise has two chapters.",
+    "tags": [
+      "filmography",
+      "career"
+    ],
+    "related_info": "KGF: Chapter 2 became the highest-grossing Kannada film."
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBC",
+    "question": "Who is Yash married to?",
+    "options": [
+      "Radhika Pandit",
+      "Kriti Kharbanda",
+      "Priya Hassan",
+      "Raveena Tandon"
+    ],
+    "answer": "Radhika Pandit",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash is married to actress Radhika Pandit.",
+    "hint": "She is also a Kannada film actress.",
+    "tags": [
+      "personal life",
+      "relationships"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBD",
+    "question": "Which 2013 film starring Yash is a college romance?",
+    "options": [
+      "Googly",
+      "Raja Huli",
+      "Gajakesari",
+      "Santhu Straight Forward"
+    ],
+    "answer": "Googly",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Googly is a college romance released in 2013.",
+    "hint": "The film was directed by Pavan Wadeyar.",
+    "tags": [
+      "filmography",
+      "romance"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBE",
+    "question": "Yash made his television debut with which show?",
+    "options": [
+      "Nanda Gokula",
+      "Moggina Manasu",
+      "Chandra",
+      "Mahima Shani Dev Kii"
+    ],
+    "answer": "Nanda Gokula",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Nanda Gokula was Yash's first TV show.",
+    "hint": "It was a Kannada television show.",
+    "tags": [
+      "television",
+      "career"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBF",
+    "question": "For which film did Yash win the Filmfare Award for Best Actor – Kannada?",
+    "options": [
+      "KGF: Chapter 1",
+      "Googly",
+      "Masterpiece",
+      "Gajakesari"
+    ],
+    "answer": "KGF: Chapter 1",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He won the award for his role in KGF: Chapter 1.",
+    "hint": "This film was released in 2018.",
+    "tags": [
+      "awards",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBG",
+    "question": "Which film features Yash as Rocky Bhai?",
+    "options": [
+      "KGF: Chapter 1",
+      "Googly",
+      "Rajadhani",
+      "Santhu Straight Forward"
+    ],
+    "answer": "KGF: Chapter 1",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash played Rocky Bhai in KGF: Chapter 1.",
+    "hint": "This character became iconic.",
+    "tags": [
+      "filmography",
+      "roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBH",
+    "question": "What is the name of Yash's debut film?",
+    "options": [
+      "Jambada Hudugi",
+      "Moggina Manasu",
+      "Rocky",
+      "Googly"
+    ],
+    "answer": "Jambada Hudugi",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash debuted in Jambada Hudugi in 2007.",
+    "hint": "It was directed by Priya Hassan.",
+    "tags": [
+      "filmography",
+      "debut"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBJ",
+    "question": "Which 2014 film starring Yash is a romantic comedy?",
+    "options": [
+      "Mr. and Mrs. Ramachari",
+      "Gajakesari",
+      "Raja Huli",
+      "Masterpiece"
+    ],
+    "answer": "Mr. and Mrs. Ramachari",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Mr. and Mrs. Ramachari is a romantic comedy released in 2014.",
+    "hint": "Yash starred opposite Radhika Pandit.",
+    "tags": [
+      "filmography",
+      "romance"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBK",
+    "question": "Which director helmed the KGF film series starring Yash?",
+    "options": [
+      "Prashanth Neel",
+      "Pavan Wadeyar",
+      "Shashank",
+      "Priya Hassan"
+    ],
+    "answer": "Prashanth Neel",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Prashanth Neel directed both KGF chapters.",
+    "hint": "He is known for action films.",
+    "tags": [
+      "filmography",
+      "directors"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBM",
+    "question": "Which 2015 film starring Yash was a commercial hit?",
+    "options": [
+      "Masterpiece",
+      "Googly",
+      "Rajadhani",
+      "Gokula"
+    ],
+    "answer": "Masterpiece",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Masterpiece was a box office success in 2015.",
+    "hint": "The film drew parallels with Bhagat Singh.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBN",
+    "question": "Yash grew out his beard for which film role?",
+    "options": [
+      "KGF: Chapter 1",
+      "Googly",
+      "Gajakesari",
+      "Santhu Straight Forward"
+    ],
+    "answer": "KGF: Chapter 1",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "He grew his beard for the role of Rocky Bhai in KGF.",
+    "hint": "This look became his signature.",
+    "tags": [
+      "roles",
+      "appearance"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBP",
+    "question": "Which 2014 film starring Yash is a fantasy action movie?",
+    "options": [
+      "Gajakesari",
+      "Googly",
+      "Raja Huli",
+      "Mr. and Mrs. Ramachari"
+    ],
+    "answer": "Gajakesari",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Gajakesari is a fantasy action film released in 2014.",
+    "hint": "The title means 'elephant-lion'.",
+    "tags": [
+      "filmography",
+      "genres"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBQ",
+    "question": "What is the name of Yash's character in Googly?",
+    "options": [
+      "Sharath",
+      "Rocky",
+      "Santhu",
+      "Ramachari"
+    ],
+    "answer": "Sharath",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash played Sharath, a university student, in Googly.",
+    "hint": "The character is a misogynist at first.",
+    "tags": [
+      "roles",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBR",
+    "question": "Which film did Yash star in opposite Radhika Pandit in 2014?",
+    "options": [
+      "Mr. and Mrs. Ramachari",
+      "Googly",
+      "Santhu Straight Forward",
+      "Gajakesari"
+    ],
+    "answer": "Mr. and Mrs. Ramachari",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash and Radhika Pandit starred together in Mr. and Mrs. Ramachari.",
+    "hint": "They later married in real life.",
+    "tags": [
+      "filmography",
+      "relationships"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBS",
+    "question": "Which 2016 film starring Yash collected over 30 crore at the box office?",
+    "options": [
+      "Santhu Straight Forward",
+      "Masterpiece",
+      "Googly",
+      "Rajadhani"
+    ],
+    "answer": "Santhu Straight Forward",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Santhu Straight Forward performed well at the box office.",
+    "hint": "It is an action romance film.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBT",
+    "question": "Yash started his acting career in which field?",
+    "options": [
+      "Theatre",
+      "Television",
+      "Films",
+      "Dance"
+    ],
+    "answer": "Theatre",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash began his career in theatre before moving to TV and films.",
+    "hint": "He acted on stage first.",
+    "tags": [
+      "career",
+      "early life"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBV",
+    "question": "Which 2011 film featured Yash as part of a group of friends on the run?",
+    "options": [
+      "Rajadhani",
+      "Googly",
+      "Masterpiece",
+      "Gokula"
+    ],
+    "answer": "Rajadhani",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rajadhani is about friends who commit a crime and flee.",
+    "hint": "Prakash Raj played a cop in this film.",
+    "tags": [
+      "filmography",
+      "crime"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBW",
+    "question": "Which language does Yash primarily act in?",
+    "options": [
+      "Kannada",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "answer": "Kannada",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash is a leading actor in Kannada cinema.",
+    "hint": "He is known as a Sandalwood star.",
+    "tags": [
+      "filmography",
+      "languages"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBX",
+    "question": "Which 2013 film did Yash appear in as a cameo in a song?",
+    "options": [
+      "Chandra",
+      "Googly",
+      "Raja Huli",
+      "Gajakesari"
+    ],
+    "answer": "Chandra",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash had a cameo in the song Tasse Otthu in Chandra.",
+    "hint": "It was a Kannada-Tamil bilingual film.",
+    "tags": [
+      "filmography",
+      "cameo"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBY",
+    "question": "What is the highest-grossing Kannada film as of 2022 starring Yash?",
+    "options": [
+      "KGF: Chapter 2",
+      "KGF: Chapter 1",
+      "Googly",
+      "Masterpiece"
+    ],
+    "answer": "KGF: Chapter 2",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "KGF: Chapter 2 became the highest-grossing Kannada film.",
+    "hint": "It is the sequel to KGF: Chapter 1.",
+    "tags": [
+      "box office",
+      "filmography"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQBZ",
+    "question": "Which film did Yash act in that was directed by Shashank?",
+    "options": [
+      "Moggina Manasu",
+      "Googly",
+      "Masterpiece",
+      "Santhu Straight Forward"
+    ],
+    "answer": "Moggina Manasu",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Shashank directed Moggina Manasu, Yash's breakthrough film.",
+    "hint": "This film won him an award.",
+    "tags": [
+      "filmography",
+      "directors"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC0",
+    "question": "In which year was KGF: Chapter 1 released?",
+    "options": [
+      "2018",
+      "2016",
+      "2022",
+      "2014"
+    ],
+    "answer": "2018",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "KGF: Chapter 1 was released in 2018.",
+    "hint": "It was released before the sequel.",
+    "tags": [
+      "filmography",
+      "release dates"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC1",
+    "question": "Which film did Yash star in that was a box office flop?",
+    "options": [
+      "Rocky",
+      "Googly",
+      "Masterpiece",
+      "Santhu Straight Forward"
+    ],
+    "answer": "Rocky",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Rocky was poorly received by critics and failed commercially.",
+    "hint": "It was his first lead role.",
+    "tags": [
+      "filmography",
+      "box office"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC2",
+    "question": "Which 2009 film featured Yash in a supporting role?",
+    "options": [
+      "Gokula",
+      "Googly",
+      "Rajadhani",
+      "Masterpiece"
+    ],
+    "answer": "Gokula",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash appeared in Gokula in 2009.",
+    "hint": "The film is about orphans.",
+    "tags": [
+      "filmography",
+      "supporting roles"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC3",
+    "question": "Which 2010 film did Yash act in?",
+    "options": [
+      "Thamassu",
+      "Googly",
+      "Rajadhani",
+      "Gajakesari"
+    ],
+    "answer": "Thamassu",
+    "difficulty": "hard",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash acted in Thamassu in 2010.",
+    "hint": "The film deals with communal violence.",
+    "tags": [
+      "filmography",
+      "genres"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC4",
+    "question": "What is Yash's nickname in the film industry?",
+    "options": [
+      "Rocking Star",
+      "Power Star",
+      "Challenging Star",
+      "Golden Star"
+    ],
+    "answer": "Rocking Star",
+    "difficulty": "easy",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Yash is popularly known as Rocking Star.",
+    "hint": "This nickname reflects his energetic screen presence.",
+    "tags": [
+      "biography",
+      "nicknames"
+    ],
+    "related_info": null
+  },
+  {
+    "questionid": "01KAQ8BH8N1HPYRYEECEYSXQC5",
+    "question": "Which actress starred with Yash in Googly?",
+    "options": [
+      "Kriti Kharbanda",
+      "Radhika Pandit",
+      "Priya Hassan",
+      "Raveena Tandon"
+    ],
+    "answer": "Kriti Kharbanda",
+    "difficulty": "medium",
+    "context": "actor",
+    "language": "eng",
+    "contentCategory": "trivia",
+    "explanation": "Kriti Kharbanda played the female lead in Googly.",
+    "hint": "She is also known for Hindi films.",
+    "tags": [
+      "filmography",
+      "co-stars"
+    ],
+    "related_info": null
+  }
+]

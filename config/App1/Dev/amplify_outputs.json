@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "region": "us-east-1",
+  "auth": {
+    "user_pool_id": "us-east-1_JSONTEST",
+    "user_pool_client_id": "client_id_json",
+    "aws_region": "us-east-1"
+  },
+  "data": {
+    "url": "https://json-test.appsync-api.us-east-1.amazonaws.com/graphql",
+    "api_key": "da2-jsonxxxxxxxxxxxxxxxxxxxxxx",
+    "default_authorization_type": "API_KEY",
+    "aws_region": "us-east-1"
+  },
+  "storage": {
+    "bucket_name": "ref-data-bucket-json-test",
+    "aws_region": "us-east-1"
+  },
+  "app_id": "j1234567890"
+}
